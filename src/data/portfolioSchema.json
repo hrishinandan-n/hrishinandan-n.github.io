@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/portfolio-schema.json",
+  "title": "Portfolio Data Schema",
+  "type": "object",
+  "required": [
+    "site",
+    "navigation",
+    "hero",
+    "about",
+    "aboutMeta",
+    "achievements",
+    "services",
+    "projects",
+    "blogs",
+    "education",
+    "experience",
+    "certifications",
+    "talks",
+    "podcasts",
+    "codingStats",
+    "contact",
+    "contactSocials",
+    "contactForm",
+    "footer"
+  ],
+  "properties": {
+    "site": {
+      "type": "object",
+      "required": ["name", "role", "location", "email", "tagline"],
+      "properties": {
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "location": { "type": "string" },
+        "email": { "type": "string" },
+        "tagline": { "type": "string" }
+      }
+    },
+    "navigation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "hero": {
+      "allOf": [{ "$ref": "#/$defs/baseItem" }],
+      "type": "object",
+      "required": ["primaryCta", "secondaryCta"],
+      "properties": {
+        "primaryCta": { "$ref": "#/$defs/linkAction" },
+        "secondaryCta": { "$ref": "#/$defs/linkAction" }
+      }
+    },
+    "about": { "$ref": "#/$defs/itemArray" },
+    "aboutMeta": {
+      "allOf": [{ "$ref": "#/$defs/baseItem" }],
+      "type": "object",
+      "required": ["intro", "cvLabel", "cvUrl"],
+      "properties": {
+        "intro": { "type": "string" },
+        "cvLabel": { "type": "string" },
+        "cvUrl": { "type": "string" }
+      }
+    },
+    "achievements": { "$ref": "#/$defs/itemArray" },
+    "services": { "$ref": "#/$defs/itemArray" },
+    "projects": { "$ref": "#/$defs/richItemArray" },
+    "blogs": { "$ref": "#/$defs/richItemArray" },
+    "education": { "$ref": "#/$defs/itemArray" },
+    "experience": { "$ref": "#/$defs/itemArray" },
+    "certifications": { "$ref": "#/$defs/itemArray" },
+    "talks": { "$ref": "#/$defs/itemArray" },
+    "podcasts": { "$ref": "#/$defs/richItemArray" },
+    "codingStats": {
+      "allOf": [{ "$ref": "#/$defs/baseItem" }],
+      "type": "object",
+      "required": ["github", "leetcode"],
+      "properties": {
+        "github": { "$ref": "#/$defs/richItem" },
+        "leetcode": { "$ref": "#/$defs/richItem" }
+      }
+    },
+    "contact": { "$ref": "#/$defs/richItemArray" },
+    "contactSocials": { "$ref": "#/$defs/richItemArray" },
+    "contactForm": {
+      "allOf": [{ "$ref": "#/$defs/baseItem" }],
+      "type": "object",
+      "required": ["appScriptUrl", "sheetId"],
+      "properties": {
+        "appScriptUrl": { "type": "string" },
+        "sheetId": { "type": "string" },
+        "successMessage": { "type": "string" },
+        "errorMessage": { "type": "string" }
+      }
+    },
+    "footer": {
+      "allOf": [{ "$ref": "#/$defs/baseItem" }],
+      "type": "object",
+      "required": ["email", "officeLocation", "phone", "links"],
+      "properties": {
+        "email": { "type": "string" },
+        "officeLocation": { "type": "string" },
+        "phone": { "type": "string" },
+        "links": { "$ref": "#/$defs/richItemArray" }
+      }
+    }
+  },
+  "$defs": {
+    "baseItem": {
+      "type": "object",
+      "required": ["id", "image", "title", "time", "description"],
+      "properties": {
+        "id": { "type": ["string", "number"] },
+        "image": { "type": "string" },
+        "title": { "type": "string" },
+        "time": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "richItem": {
+      "allOf": [{ "$ref": "#/$defs/baseItem" }],
+      "type": "object",
+      "properties": {
+        "github": { "type": "string" },
+        "website": { "type": "string" },
+        "heatmapImage": { "type": "string" },
+        "highlighted": { "type": "boolean" }
+      }
+    },
+    "itemArray": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/baseItem" }
+    },
+    "richItemArray": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/richItem" }
+    },
+    "linkAction": {
+      "type": "object",
+      "required": ["label", "href"],
+      "properties": {
+        "label": { "type": "string" },
+        "href": { "type": "string" }
+      }
+    }
+  }
+}
