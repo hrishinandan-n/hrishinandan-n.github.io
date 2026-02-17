@@ -10,7 +10,7 @@ function FooterSection({ footer }) {
     >
       <div className="section-shell grid gap-3 md:grid-cols-[0.7fr_1.3fr] md:items-center">
         <div>
-          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-accent">Footer</p>
+          {/* <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-accent">Footer</p> */}
           <h2 className="mt-1 font-display text-xl font-bold text-ink">{footer.title}</h2>
           <p className="text-xs text-slate-400">{footer.description}</p>
         </div>

@@ -9,7 +9,7 @@ function HeroSection({ hero, site }) {
           <h1 className="font-display text-4xl font-bold leading-tight text-ink sm:text-5xl lg:text-6xl">
             {hero.title}
           </h1>
-          <p className="text-base font-semibold text-slate-300 sm:text-lg">{hero.time}</p>
+          {/* <p className="text-base font-semibold text-slate-300 sm:text-lg">{hero.time}</p> */}
           <p className="max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-lg">{hero.description}</p>
           <div className="flex flex-wrap gap-3">
             <a

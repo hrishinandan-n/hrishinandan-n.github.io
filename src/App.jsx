@@ -22,7 +22,7 @@ function App() {
       <Navbar site={data.site} navigation={data.navigation} />
       <main className="space-y-16 pb-10 pt-6 sm:space-y-20">
         <HeroSection hero={data.hero} site={data.site} />
-        <AboutSection about={data.about} aboutMeta={data.aboutMeta} />
+        <AboutSection aboutMeta={data.aboutMeta} contactSocials={data.contactSocials} />
         <AchievementsSection achievements={data.achievements} />
         <ServicesSection services={data.services} />
         <ProjectsSection projects={data.projects} />
@@ -35,7 +35,6 @@ function App() {
         <CodingStatsSection codingStats={data.codingStats} />
         <ContactSection
           contactForm={data.contactForm}
-          contactSocials={data.contactSocials}
           site={data.site}
         />
       </main>

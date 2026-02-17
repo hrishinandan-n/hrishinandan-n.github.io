@@ -1,4 +1,3 @@
-import GlassCard from "../components/cards/GlassCard";
 import SectionHeading from "../components/layout/SectionHeading";
 
 const DEFAULT_ABOUT_META = {
@@ -8,15 +7,18 @@ const DEFAULT_ABOUT_META = {
   cvUrl: "#"
 };
 
-function AboutSection({ about, aboutMeta }) {
+const DEFAULT_SOCIALS = [];
+
+function AboutSection({ aboutMeta, contactSocials }) {
   const meta = aboutMeta || DEFAULT_ABOUT_META;
+  const socials = contactSocials || DEFAULT_SOCIALS;
 
   return (
     <section id="about" className="section-shell scroll-mt-24">
       <SectionHeading
         eyebrow="About"
-        title="Building products with clarity, speed, and personality"
-        description="Glassmorphism cards summarize my working style and delivery philosophy."
+        // title="Building products with clarity, speed, and personality"
+        // description="A quick summary of my focus and the platforms where I share my work."
       />
 
       <div className="mb-6 flex flex-col gap-4 rounded-2xl border border-slate-700 bg-panel/70 p-5 sm:flex-row sm:items-center sm:justify-between">
@@ -30,11 +32,33 @@ function AboutSection({ about, aboutMeta }) {
         </a>
       </div>
 
-      <div className="grid gap-5 md:grid-cols-2">
-        {about.map((item) => (
-          <GlassCard key={item.id} item={item} />
-        ))}
-      </div>
+      {socials.length ? (
+        <div>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-slate-300">
+            Social Profiles
+          </p>
+          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            {socials.map((item) => (
+              <a
+                key={item.id}
+                href={item.website}
+                target="_blank"
+                rel="noreferrer"
+                className="group section-fade flex min-h-[84px] items-center gap-3 rounded-2xl border border-slate-700 bg-panel/75 px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-accent/70 hover:shadow-lift"
+              >
+                <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-slate-600 bg-slate-900/80 transition duration-300 group-hover:border-accent/70 group-hover:bg-slate-800">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="h-7 w-7 object-contain transition duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <h3 className="font-display text-lg font-semibold text-ink">{item.title}</h3>
+              </a>
+            ))}
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 }

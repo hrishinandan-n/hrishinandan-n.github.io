@@ -6,12 +6,12 @@ function AchievementsSection({ achievements }) {
     <section id="achievements" className="section-shell scroll-mt-24">
       <SectionHeading
         eyebrow="Achievements"
-        title="Milestones that moved product outcomes"
-        description="Grid-based elevation cards emphasize impact and chronology."
+        // title="Milestones and Recognition"
+        // description="Selected achievements with supporting references and snapshots."
       />
       <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
         {achievements.map((item) => (
-          <ElevationCard key={item.id} item={item} />
+          <ElevationCard key={item.id} item={item} enableImagePopup />
         ))}
       </div>
     </section>

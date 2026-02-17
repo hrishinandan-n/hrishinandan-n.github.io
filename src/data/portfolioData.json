@@ -1,32 +1,47 @@
 {
   "site": {
-    "name": "Avery Stone",
-    "role": "Product Engineer",
-    "location": "Austin, Texas",
-    "email": "hello@averystone.dev",
-    "tagline": "Building elegant products with measurable impact."
+    "name": "Hrishinandan N",
+    "role": "Machine Learning Engineer",
+    "location": "Kerala, India",
+    "email": "hrishinandanofficial@gmail.com",
+    "tagline": "Building intelligent systems and sharing technical insights through writing."
   },
   "navigation": [
-    { "id": "hero", "label": "Home" },
-    { "id": "about", "label": "About" },
-    { "id": "achievements", "label": "Achievements" },
-    { "id": "services", "label": "Services" },
-    { "id": "projects", "label": "Projects" },
-    { "id": "blogs", "label": "Blogs" },
-    { "id": "education", "label": "Education" },
-    { "id": "experience", "label": "Experience" },
-    { "id": "certifications", "label": "Certifications" },
-    { "id": "talks", "label": "Talks" },
-    { "id": "podcasts", "label": "Podcasts" },
-    { "id": "coding-stats", "label": "Streaks" },
-    { "id": "contact", "label": "Contact" }
+    {
+      "id": "hero",
+      "label": "Home"
+    },
+    {
+      "id": "about",
+      "label": "About"
+    },
+    {
+      "id": "services",
+      "label": "Services"
+    },
+    {
+      "id": "achievements",
+      "label": "Achievements"
+    },
+    {
+      "id": "blogs",
+      "label": "Blogs"
+    },
+    {
+      "id": "certifications",
+      "label": "Certifications"
+    },
+    {
+      "id": "talks",
+      "label": "Talks"
+    }
   ],
   "hero": {
     "id": "hero-1",
-    "image": "/assets/hero/photo_hrishi.png",
-    "title": "Avery Stone",
+    "image": "/assets/hero/hero-portrait.png",
+    "title": "Hrishinandan N",
     "time": "Available for 2026 Collaborations",
-    "description": "I craft high-performance web experiences, mentor teams, and turn complex product ideas into polished digital systems.",
+    "description": "Machine Learning Intern - Patent Co-Inventor - Computer Science Engineer",
     "primaryCta": {
       "label": "View Projects",
       "href": "#projects"
@@ -65,31 +80,40 @@
   "achievements": [
     {
       "id": "achievement-1",
-      "image": "/assets/achievements/achievement-growth.svg",
-      "title": "Platform Growth",
-      "time": "2025",
-      "description": "Led a redesign that improved trial-to-paid conversion by 31% in three months."
+      "image": "/assets/achievements/achievement-performance.jpg",
+      "title": "Best Performer",
+      "time": "2026 January",
+      "description": "Managed to complete all tasks and reviews within deadline.",
+      "website": "https://www.linkedin.com/posts/hrishinandan_remotework-professionalgrowth-recognition-activity-7426844900509310976-T6iF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+      "referenceLabel": "View"
     },
     {
       "id": "achievement-2",
-      "image": "/assets/achievements/achievement-performance.svg",
-      "title": "Performance Win",
-      "time": "2024",
-      "description": "Reduced largest contentful paint from 4.1s to 1.6s across the main product suite."
+      "image": "/assets/achievements/achievement-growth.png",
+      "title": "Patent for BTech Project",
+      "time": "2025 December",
+      "description": "Patent published for project \"Opticmate A Smart Blind Assistant\"",
+      "website":"https://www.linkedin.com/posts/hrishinandan_assistivetech-patentpublished-innovation-activity-7406543659858321408-kxZN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+      "referenceLabel":"View"
     },
     {
       "id": "achievement-3",
-      "image": "/assets/achievements/achievement-team.svg",
-      "title": "Team Enablement",
-      "time": "2023",
-      "description": "Built a reusable component library that shortened delivery cycles by 40%."
+      "image": "/assets/achievements/achievement-growth.jpeg",
+      "title": "Invited Speaker at My Alma Mater",
+      "time": "2025 September",
+      "description": "Conducted a 3 day workshop on Cybersecurity.",
+      "website":"https://www.linkedin.com/posts/hrishinandan_cybersecurity-ethicalhacking-knowledgesharing-activity-7376262121489125376-Vl8r?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+      "referenceLabel":"View"
+      
     },
     {
       "id": "achievement-4",
-      "image": "/assets/achievements/achievement-award.svg",
-      "title": "Industry Recognition",
-      "time": "2022",
-      "description": "Received a regional innovation award for inclusive UX implementation."
+      "image": "/assets/achievements/achievement-award.jpg",
+      "title": "Best Coordinator",
+      "time": "2025 August",
+      "description": "Coordinated activies to improve communication of a crowd.",
+      "website": "https://www.linkedin.com/posts/hrishinandan_leadership-communication-recognition-activity-7371537108018266112-LpMy?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+      "referenceLabel": "View"
     }
   ],
   "services": [
@@ -364,23 +388,23 @@
     "image": "/assets/social/github.svg",
     "title": "Live Coding Streak Boards",
     "time": "Real-time",
-    "description": "These boards refresh from public profile services and reflect current GitHub and LeetCode activity.",
+    "description": "Live snapshots from my GitHub and LeetCode profiles.",
     "github": {
       "id": "coding-github-1",
-      "image": "https://streak-stats.demolab.com?user=averystone&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=22D3EE&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE",
-      "heatmapImage": "https://github-readme-activity-graph.vercel.app/graph?username=averystone&theme=github-dark&hide_border=true&bg_color=0D1117&color=22D3EE&line=22D3EE&point=22D3EE",
+      "image": "https://streak-stats.demolab.com?user=hrishinandan-n&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=22D3EE&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE",
+      "heatmapImage": "https://github-readme-activity-graph.vercel.app/graph?username=hrishinandan-n&theme=github-dark&hide_border=true&bg_color=0D1117&color=22D3EE&line=22D3EE&point=22D3EE",
       "title": "GitHub Streak",
       "time": "Live from GitHub",
       "description": "Daily contribution streak and commit consistency from my GitHub profile.",
-      "website": "https://github.com/averystone"
+      "website": "https://github.com/hrishinandan-n"
     },
     "leetcode": {
       "id": "coding-leetcode-1",
-      "image": "https://leetcard.jacoblin.cool/averystone?theme=dark&font=Manrope&ext=heatmap",
+      "image": "https://leetcard.jacoblin.cool/hrishinandan_n?theme=dark&font=Manrope&ext=heatmap",
       "title": "LeetCode Streak",
       "time": "Live from LeetCode",
       "description": "Current coding activity board from my LeetCode profile.",
-      "website": "https://leetcode.com/averystone/"
+      "website": "https://leetcode.com/u/hrishinandan_n"
     }
   },
   "contact": [
@@ -416,7 +440,7 @@
       "title": "LinkedIn",
       "time": "Professional",
       "description": "LinkedIn profile",
-      "website": "https://linkedin.com/in/averystone"
+      "website": "https://linkedin.com/in/hrishinandan"
     },
     {
       "id": "social-github",
@@ -424,7 +448,7 @@
       "title": "GitHub",
       "time": "Code",
       "description": "GitHub profile",
-      "website": "https://github.com/averystone"
+      "website": "https://github.com/hrishinandan-n"
     },
     {
       "id": "social-x",
@@ -432,7 +456,7 @@
       "title": "X",
       "time": "Updates",
       "description": "X profile",
-      "website": "https://x.com/averystone"
+      "website": "https://x.com/hrishinandan_n"
     },
     {
       "id": "social-medium",
@@ -440,7 +464,7 @@
       "title": "Medium",
       "time": "Articles",
       "description": "Medium profile",
-      "website": "https://medium.com/@averystone"
+      "website": "https://medium.com/@hrishinandan"
     },
     {
       "id": "social-credly",
@@ -448,7 +472,7 @@
       "title": "Credly",
       "time": "Credentials",
       "description": "Credly profile",
-      "website": "https://www.credly.com/users/avery-stone"
+      "website": "https://www.credly.com/users/hrishinandan_n"
     },
     {
       "id": "social-leetcode",
@@ -456,15 +480,15 @@
       "title": "LeetCode",
       "time": "Practice",
       "description": "LeetCode profile",
-      "website": "https://leetcode.com/averystone/"
+      "website": "https://leetcode.com/u/hrishinandan_n/"
     }
   ],
   "contactForm": {
     "id": "contact-form-1",
     "image": "/assets/contact/contact-form.svg",
-    "title": "Project Inquiry Form",
-    "time": "Connected with Google Apps Script",
-    "description": "This form sends your message into the spreadsheet linked to your Apps Script deployment.",
+    "title": "",
+    "time": "",
+    "description": "",
     "appScriptUrl": "https://script.google.com/macros/s/AKfycbxJxm2D2zDWqxnQXKSzYWNkG2hpNcpWUkOY4iVmGDyrVsrxR1X12i0RAq5M0pflfQBI7g/exec",
     "sheetId": "1M_1r8einx9mrNaj6G3lBsIn--GBgxreTJ02DOTMqmbU",
     "successMessage": "Thanks for reaching out. Your message has been recorded successfully.",
@@ -472,37 +496,21 @@
   },
   "footer": {
     "id": "footer-1",
-    "image": "/assets/hero/hero-portrait.svg",
-    "title": "Avery Stone",
+    "image": "/assets/hero/hero-portrait.png",
+    "title": "Hrishinandan N",
     "time": "2026",
-    "description": "Thank you for visiting this portfolio. Let us build something meaningful together.",
-    "email": "hello@averystone.dev",
-    "officeLocation": "Austin, Texas, USA",
-    "phone": "+1 (512) 555-0184",
+    "description": "Thank you for visiting this portfolio.",
+    "email": "hrishinandanofficial@gmail.com",
+    "officeLocation": "Hustle Hub ,Tech Park, Bengaluru, India",
+    "phone": "+91 90748 09433",
     "links": [
       {
         "id": "footer-link-1",
         "image": "/assets/contact/contact-email.svg",
         "title": "Email",
         "time": "Anytime",
-        "description": "hello@averystone.dev",
-        "website": "mailto:hello@averystone.dev"
-      },
-      {
-        "id": "footer-link-2",
-        "image": "/assets/contact/contact-linkedin.svg",
-        "title": "LinkedIn",
-        "time": "Business",
-        "description": "Connect on LinkedIn",
-        "website": "https://linkedin.com/in/averystone"
-      },
-      {
-        "id": "footer-link-3",
-        "image": "/assets/contact/contact-calendar.svg",
-        "title": "Schedule",
-        "time": "Weekdays",
-        "description": "Book a meeting",
-        "website": "https://cal.com/averystone/intro"
+        "description": "hrishinandanofficial@gmail.com",
+        "website": "mailto:hrishinandanofficial@gmail.com"
       }
     ]
   }

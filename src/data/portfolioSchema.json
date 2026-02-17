@@ -67,7 +67,7 @@
         "cvUrl": { "type": "string" }
       }
     },
-    "achievements": { "$ref": "#/$defs/itemArray" },
+    "achievements": { "$ref": "#/$defs/richItemArray" },
     "services": { "$ref": "#/$defs/itemArray" },
     "projects": { "$ref": "#/$defs/richItemArray" },
     "blogs": { "$ref": "#/$defs/richItemArray" },
@@ -128,6 +128,7 @@
       "properties": {
         "github": { "type": "string" },
         "website": { "type": "string" },
+        "referenceLabel": { "type": "string" },
         "heatmapImage": { "type": "string" },
         "highlighted": { "type": "boolean" }
       }
