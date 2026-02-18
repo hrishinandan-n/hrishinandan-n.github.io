@@ -4,11 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        base: "#05070d",
-        ink: "#e5edff",
-        accent: "#22d3ee",
-        accentSoft: "#0b3a47",
-        panel: "#101726"
+        base: "#040c16",
+        ink: "#f4f8ff",
+        accent: "#b8ff4e",
+        accentSoft: "#7ea6c7",
+        panel: "#0d1b2c"
       },
       boxShadow: {
         lift: "0 20px 45px rgba(1, 6, 20, 0.45)"

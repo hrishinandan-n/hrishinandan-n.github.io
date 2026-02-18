@@ -1,7 +1,7 @@
 function CarouselCard({ item, type }) {
   return (
-    <article className="section-fade flex h-full flex-col overflow-hidden rounded-3xl border border-slate-700 bg-panel shadow-sm">
-      <img src={item.image} alt={item.title} className="h-44 w-full object-cover" />
+    <article className="section-fade glass-card glass-hover flex h-full flex-col">
+      <img src={item.image} alt={item.title} className="h-44 w-full object-cover opacity-95" />
       <div className="flex flex-1 flex-col p-5">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">{item.time}</p>
         <h3 className="mt-2 font-display text-xl font-semibold text-ink">{item.title}</h3>
@@ -10,7 +10,7 @@ function CarouselCard({ item, type }) {
           {item.github ? (
             <a
               href={item.github}
-              className="rounded-full border border-slate-600 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-slate-200 transition hover:border-accent hover:text-accent"
+              className="rounded-full border border-white/30 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-slate-200 transition hover:border-accent hover:text-accent"
             >
               GitHub
             </a>
@@ -18,7 +18,7 @@ function CarouselCard({ item, type }) {
           {item.website ? (
             <a
               href={item.website}
-              className="rounded-full border border-slate-600 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-slate-200 transition hover:border-accent hover:text-accent"
+              className="rounded-full border border-white/30 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-slate-200 transition hover:border-accent hover:text-accent"
             >
               {type === "podcast" ? "Listen" : "Visit"}
             </a>

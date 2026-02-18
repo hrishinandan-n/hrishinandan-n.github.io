@@ -40,7 +40,7 @@ function CarouselTrack({ items, renderItem, ariaLabel }) {
       <button
         type="button"
         onClick={() => moveCarousel(-1)}
-        className="absolute left-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 rounded-full border border-slate-600 bg-slate-900/80 text-lg font-bold text-ink shadow-sm transition hover:bg-slate-700 lg:grid lg:place-items-center"
+        className="absolute left-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 rounded-full border border-white/30 bg-slate-900/60 text-lg font-bold text-ink backdrop-blur-md transition hover:border-accent/60 hover:bg-slate-800/80 lg:grid lg:place-items-center"
         aria-label="Scroll left"
       >
         &lt;
@@ -63,7 +63,7 @@ function CarouselTrack({ items, renderItem, ariaLabel }) {
       <button
         type="button"
         onClick={() => moveCarousel(1)}
-        className="absolute right-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 rounded-full border border-slate-600 bg-slate-900/80 text-lg font-bold text-ink shadow-sm transition hover:bg-slate-700 lg:grid lg:place-items-center"
+        className="absolute right-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 rounded-full border border-white/30 bg-slate-900/60 text-lg font-bold text-ink backdrop-blur-md transition hover:border-accent/60 hover:bg-slate-800/80 lg:grid lg:place-items-center"
         aria-label="Scroll right"
       >
         &gt;

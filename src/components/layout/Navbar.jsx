@@ -6,7 +6,7 @@ function Navbar({ site, navigation }) {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-700/70 bg-slate-950/85 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/15 bg-slate-950/45 backdrop-blur-xl">
       <div className="section-shell flex h-16 items-center justify-between">
         <a href="#hero" className="font-display text-lg font-bold tracking-tight text-ink">
           {site.name}
@@ -14,7 +14,7 @@ function Navbar({ site, navigation }) {
 
         <button
           type="button"
-          className="rounded-xl border border-slate-600 px-3 py-2 text-sm font-semibold text-slate-200 md:hidden"
+          className="glass-subcard px-3 py-2 text-sm font-semibold text-slate-200 md:hidden"
           onClick={() => setIsOpen((current) => !current)}
           aria-expanded={isOpen}
           aria-label="Toggle navigation"
@@ -41,7 +41,7 @@ function Navbar({ site, navigation }) {
             <a
               key={item.id}
               href={`#${item.id}`}
-              className="rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition hover:bg-accentSoft hover:text-accent"
+              className="glass-subcard px-3 py-2 text-sm font-semibold text-slate-200 transition hover:border-accent/45 hover:text-accent"
               onClick={closeMenu}
             >
               {item.label}

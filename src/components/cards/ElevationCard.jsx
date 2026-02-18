@@ -1,13 +1,14 @@
 import { useEffect, useState } from "react";
 
-function ElevationCard({ item, enableImagePopup = false }) {
+function ElevationCard({ item, enableImagePopup = false, showCgpa = false }) {
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
   const hasReferenceLink = Boolean(item.website);
+  const cgpaValue = typeof item.cgpa === "string" && item.cgpa.trim() ? item.cgpa.trim() : "Add CGPA";
+  const imageHeightClassName = showCgpa ? "h-36" : "h-40";
   const accentToken = {
-    glow: "bg-accent/25",
     borderHover: "hover:border-accent/45",
     time: "text-accent",
-    link: "border-accent/45 text-accent hover:bg-accent hover:text-slate-950",
+    link: "border-accent/45 text-accent hover:bg-accent hover:text-white",
     imageBorder: "hover:border-accent/35"
   };
 
@@ -32,17 +33,13 @@ function ElevationCard({ item, enableImagePopup = false }) {
   return (
     <>
       <article
-        className={`group section-fade relative overflow-hidden rounded-3xl border border-slate-700 bg-panel p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lift ${accentToken.borderHover}`}
+        className={`group section-fade glass-card glass-hover p-6 ${accentToken.borderHover}`}
       >
-        <div
-          className={`pointer-events-none absolute -right-12 -top-12 h-24 w-24 rounded-full opacity-0 blur-3xl transition duration-300 group-hover:opacity-100 ${accentToken.glow}`}
-        />
-
         {enableImagePopup ? (
           <button
             type="button"
             onClick={() => setIsPreviewOpen(true)}
-            className={`mb-5 block w-full overflow-hidden rounded-2xl border border-slate-700/60 transition duration-300 ${accentToken.imageBorder}`}
+            className={`mb-5 block w-full overflow-hidden rounded-2xl border border-white/20 transition duration-300 ${accentToken.imageBorder}`}
             aria-label={`Open ${item.title} image`}
           >
             <img
@@ -55,11 +52,18 @@ function ElevationCard({ item, enableImagePopup = false }) {
           <img
             src={item.image}
             alt={item.title}
-            className="mb-5 h-40 w-full rounded-2xl object-cover transition duration-500 group-hover:scale-[1.02]"
+            className={`mb-5 w-full rounded-2xl border border-white/15 object-cover transition duration-500 group-hover:scale-[1.02] ${imageHeightClassName}`}
           />
         )}
 
-        <p className={`text-xs font-semibold uppercase tracking-[0.2em] ${accentToken.time}`}>{item.time}</p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className={`text-xs font-semibold uppercase tracking-[0.2em] ${accentToken.time}`}>{item.time}</p>
+          {showCgpa ? (
+            <p className="inline-flex rounded-full border border-white/25 bg-white/[0.04] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#dce8fa]">
+              CGPA: {cgpaValue}
+            </p>
+          ) : null}
+        </div>
         <h3 className="mt-2 font-display text-xl font-semibold text-ink">{item.title}</h3>
         <p className="mt-3 text-sm leading-relaxed text-slate-300">{item.description}</p>
 

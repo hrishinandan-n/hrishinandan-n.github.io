@@ -1,10 +1,10 @@
 {
   "site": {
     "name": "Hrishinandan N",
-    "role": "Machine Learning Engineer",
+    "role": "Aspiring Machine Learning Engineer",
     "location": "Kerala, India",
     "email": "hrishinandanofficial@gmail.com",
-    "tagline": "Building intelligent systems and sharing technical insights through writing."
+    "tagline": ""
   },
   "navigation": [
     {
@@ -18,10 +18,6 @@
     {
       "id": "services",
       "label": "Services"
-    },
-    {
-      "id": "achievements",
-      "label": "Achievements"
     },
     {
       "id": "blogs",
@@ -41,7 +37,7 @@
     "image": "/assets/hero/hero-portrait.png",
     "title": "Hrishinandan N",
     "time": "Available for 2026 Collaborations",
-    "description": "Machine Learning Intern - Patent Co-Inventor - Computer Science Engineer",
+    "description": "Patent Co-Inventor - CS Engineer - Technical Writer - Workshop Mentor",
     "primaryCta": {
       "label": "View Projects",
       "href": "#projects"
@@ -57,14 +53,7 @@
       "image": "/assets/about/about-craft.svg",
       "title": "Design-Led Development",
       "time": "2019 - Present",
-      "description": "I bridge design and engineering to deliver products that are intuitive, scalable, and conversion-oriented."
-    },
-    {
-      "id": "about-2",
-      "image": "/assets/about/about-system.svg",
-      "title": "Systems Thinker",
-      "time": "Cross-Functional",
-      "description": "From architecture to launch strategy, I align frontend quality with product and business goals."
+      "description": ""
     }
   ],
   "aboutMeta": {
@@ -72,8 +61,16 @@
     "image": "/assets/about/about-summary.svg",
     "title": "About Summary",
     "time": "Current Focus",
-    "description": "I am a frontend engineer focused on crafting reliable user experiences, clean design systems, and fast product delivery through modern React architecture.",
-    "intro": "I work at the intersection of product and engineering to deliver interfaces that are clear, accessible, and high-performing. My approach combines practical architecture decisions with design sensitivity so teams can scale features without losing user trust.",
+    "description": "",
+    "heading": "Who I Am",
+    "subtitle": "Machine Learning Engineer focused on practical, human-centered intelligent systems.",
+    "intro": "I am a Computer Science Engineer building AI-driven solutions that solve real-world problems. As a co-inventor of a published patent from my final year project and a mentor in workshops at my alma mater, I combine hands-on innovation with knowledge sharing. I am driven to explore the next frontier of intelligent systems and contribute to technologies that shape the future.",
+    "focusAreas": [
+      "Machine Learning",
+      "Applied AI",
+      "Computer Vision",
+      "Product Thinking"
+    ],
     "cvLabel": "Download CV",
     "cvUrl": "/assets/cv/avery-stone-cv.pdf"
   },
@@ -93,8 +90,8 @@
       "title": "Patent for BTech Project",
       "time": "2025 December",
       "description": "Patent published for project \"Opticmate A Smart Blind Assistant\"",
-      "website":"https://www.linkedin.com/posts/hrishinandan_assistivetech-patentpublished-innovation-activity-7406543659858321408-kxZN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
-      "referenceLabel":"View"
+      "website": "https://www.linkedin.com/posts/hrishinandan_assistivetech-patentpublished-innovation-activity-7406543659858321408-kxZN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+      "referenceLabel": "View"
     },
     {
       "id": "achievement-3",
@@ -102,9 +99,8 @@
       "title": "Invited Speaker at My Alma Mater",
       "time": "2025 September",
       "description": "Conducted a 3 day workshop on Cybersecurity.",
-      "website":"https://www.linkedin.com/posts/hrishinandan_cybersecurity-ethicalhacking-knowledgesharing-activity-7376262121489125376-Vl8r?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
-      "referenceLabel":"View"
-      
+      "website": "https://www.linkedin.com/posts/hrishinandan_cybersecurity-ethicalhacking-knowledgesharing-activity-7376262121489125376-Vl8r?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+      "referenceLabel": "View"
     },
     {
       "id": "achievement-4",
@@ -239,54 +235,20 @@
   "education": [
     {
       "id": "education-1",
-      "image": "/assets/education/education-cs.svg",
-      "title": "B.S. Computer Science",
-      "time": "2015 - 2019",
-      "description": "University of Illinois Urbana-Champaign, Human-Centered Computing track."
-    },
-    {
-      "id": "education-2",
-      "image": "/assets/education/education-ux.svg",
-      "title": "UX Research Certification",
-      "time": "2021",
-      "description": "Nielsen Norman Group specialization in usability testing and synthesis."
-    },
-    {
-      "id": "education-3",
-      "image": "/assets/education/education-cloud.svg",
-      "title": "Cloud Fundamentals",
-      "time": "2022",
-      "description": "Google Cloud coursework focused on distributed systems and observability."
+      "image": "/assets/education/education-cs.jpeg",
+      "title": "B.Tech. Computer Science and Engineering",
+      "time": "2020 - 2024",
+      "description": "Vimal Jyothi Engineering College, Kannur",
+      "cgpa": "First Class"
     }
   ],
   "experience": [
     {
       "id": "experience-1",
-      "image": "/assets/experience/experience-lead.svg",
-      "title": "Senior Product Engineer, Northstar Labs",
-      "time": "2023 - Present",
-      "description": "Leading frontend architecture and mentoring engineers across two SaaS products."
-    },
-    {
-      "id": "experience-2",
-      "image": "/assets/experience/experience-staff.svg",
-      "title": "Staff Frontend Engineer, Orbit Commerce",
-      "time": "2021 - 2023",
-      "description": "Built an experimentation framework and shipped a new checkout journey."
-    },
-    {
-      "id": "experience-3",
-      "image": "/assets/experience/experience-engineer.svg",
-      "title": "Frontend Engineer, Elevate Health",
-      "time": "2019 - 2021",
-      "description": "Delivered accessible patient workflows used by over 120k monthly users."
-    },
-    {
-      "id": "experience-4",
-      "image": "/assets/experience/experience-intern.svg",
-      "title": "Software Engineering Intern, BrightRoute",
-      "time": "Summer 2018",
-      "description": "Implemented mapping features and analytics dashboards for logistics teams."
+      "image": "/assets/experience/experience-intern.avif",
+      "title": "Internship, Brototype",
+      "time": "May 2025 - Present",
+      "description": "Best Performer - Best Coordinator"
     }
   ],
   "certifications": [
@@ -322,65 +284,20 @@
   "talks": [
     {
       "id": "talk-1",
-      "image": "/assets/talks/talk-react.svg",
-      "title": "State Architecture for Growing React Teams",
-      "time": "React Summit 2025",
-      "description": "Shared patterns for balancing autonomy and consistency in large frontend codebases."
-    },
-    {
-      "id": "talk-2",
-      "image": "/assets/talks/talk-product.svg",
-      "title": "Design Systems as Product Infrastructure",
-      "time": "UXDX 2024",
-      "description": "Explored how system thinking accelerates experiments and product quality."
-    },
-    {
-      "id": "talk-3",
-      "image": "/assets/talks/talk-performance.svg",
-      "title": "Frontends at 60 FPS",
-      "time": "JS Nation 2024",
-      "description": "Demonstrated practical approaches to sustain smooth interactions at scale."
-    },
-    {
-      "id": "talk-4",
-      "image": "/assets/talks/talk-accessibility.svg",
-      "title": "Inclusive UX by Default",
-      "time": "A11y Camp 2023",
-      "description": "Presented implementation tactics for integrating accessibility into delivery workflows."
+      "image": "/assets/talks/talk-react.jpeg",
+      "title": "Cybersecurity and Ethical Hacking",
+      "time": "2025 September 15",
+      "description": "3 days workshop at Vimal Jyothi Engineering College, Chemperi"
     }
   ],
   "podcasts": [
     {
       "id": "podcast-1",
       "image": "/assets/podcasts/podcast-leadership.svg",
-      "title": "Frontend Leadership in Fast Teams",
+      "title": "",
       "time": "Episode 88",
-      "description": "A conversation on team rituals, architecture ownership, and product accountability.",
-      "website": "https://podcasts.example.com/frontend-leadership"
-    },
-    {
-      "id": "podcast-2",
-      "image": "/assets/podcasts/podcast-design.svg",
-      "title": "From Mockups to Maintained UI",
-      "time": "Episode 71",
-      "description": "How engineering and design can collaborate beyond handoff models.",
-      "website": "https://podcasts.example.com/mockups-maintained-ui"
-    },
-    {
-      "id": "podcast-3",
-      "image": "/assets/podcasts/podcast-career.svg",
-      "title": "Career Paths in Product Engineering",
-      "time": "Episode 57",
-      "description": "Advice on growing from implementation focus to product-level influence.",
-      "website": "https://podcasts.example.com/product-engineering-career"
-    },
-    {
-      "id": "podcast-4",
-      "image": "/assets/podcasts/podcast-performance.svg",
-      "title": "Speed as a Brand Promise",
-      "time": "Episode 42",
-      "description": "Why performance work should be framed as customer trust, not technical debt.",
-      "website": "https://podcasts.example.com/speed-brand-promise"
+      "description": "",
+      "website": ""
     }
   ],
   "codingStats": {
@@ -412,31 +329,16 @@
       "id": "contact-1",
       "image": "/assets/contact/contact-email.svg",
       "title": "Email",
-      "time": "Response in 24 hours",
-      "description": "hello@averystone.dev",
-      "website": "mailto:hello@averystone.dev"
-    },
-    {
-      "id": "contact-2",
-      "image": "/assets/contact/contact-linkedin.svg",
-      "title": "LinkedIn",
-      "time": "Professional Network",
-      "description": "Connect for collaborations and speaking opportunities.",
-      "website": "https://linkedin.com/in/averystone"
-    },
-    {
-      "id": "contact-3",
-      "image": "/assets/contact/contact-calendar.svg",
-      "title": "Book a Call",
-      "time": "30-minute intro",
-      "description": "Discuss product goals, scope, and delivery timelines.",
-      "website": "https://cal.com/averystone/intro"
+      "time": "",
+      "description": "",
+      "website": ""
     }
   ],
   "contactSocials": [
     {
       "id": "social-linkedin",
       "image": "/assets/social/linkedin.svg",
+      "iconPath": "/assets/social/linkedin.svg",
       "title": "LinkedIn",
       "time": "Professional",
       "description": "LinkedIn profile",
@@ -445,6 +347,7 @@
     {
       "id": "social-github",
       "image": "/assets/social/github.svg",
+      "iconPath": "/assets/social/github.svg",
       "title": "GitHub",
       "time": "Code",
       "description": "GitHub profile",
@@ -453,6 +356,7 @@
     {
       "id": "social-x",
       "image": "/assets/social/x.svg",
+      "iconPath": "/assets/social/x.svg",
       "title": "X",
       "time": "Updates",
       "description": "X profile",
@@ -461,6 +365,7 @@
     {
       "id": "social-medium",
       "image": "/assets/social/medium.svg",
+      "iconPath": "/assets/social/medium.svg",
       "title": "Medium",
       "time": "Articles",
       "description": "Medium profile",
@@ -469,6 +374,7 @@
     {
       "id": "social-credly",
       "image": "/assets/social/credly.svg",
+      "iconPath": "/assets/social/credly.svg",
       "title": "Credly",
       "time": "Credentials",
       "description": "Credly profile",
@@ -477,10 +383,20 @@
     {
       "id": "social-leetcode",
       "image": "/assets/social/leetcode.svg",
+      "iconPath": "/assets/social/leetcode.svg",
       "title": "LeetCode",
       "time": "Practice",
       "description": "LeetCode profile",
       "website": "https://leetcode.com/u/hrishinandan_n/"
+    },
+    {
+      "id": "social-kaggle",
+      "image": "/assets/social/kaggle.svg",
+      "iconPath": "/assets/social/kaggle.svg",
+      "title": "Kaggle",
+      "time": "Notebooks",
+      "description": "Kaggle profile",
+      "website": "https://www.kaggle.com/hrishinandankaggle"
     }
   ],
   "contactForm": {
@@ -489,10 +405,10 @@
     "title": "",
     "time": "",
     "description": "",
-    "appScriptUrl": "https://script.google.com/macros/s/AKfycbxJxm2D2zDWqxnQXKSzYWNkG2hpNcpWUkOY4iVmGDyrVsrxR1X12i0RAq5M0pflfQBI7g/exec",
-    "sheetId": "1M_1r8einx9mrNaj6G3lBsIn--GBgxreTJ02DOTMqmbU",
-    "successMessage": "Thanks for reaching out. Your message has been recorded successfully.",
-    "errorMessage": "Submission failed. Please confirm your Apps Script URL and sheet permissions."
+    "appScriptUrl": "",
+    "sheetId": "",
+    "successMessage": "Thanks for reaching out.",
+    "errorMessage": "Submission failed."
   },
   "footer": {
     "id": "footer-1",

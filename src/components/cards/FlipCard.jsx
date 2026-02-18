@@ -18,8 +18,8 @@ function FlipCard({ item, frontLabel = "Card" }) {
       aria-label={`${item.title} details`}
     >
       <div className="flip-card-inner">
-        <div className="flip-card-face overflow-hidden rounded-3xl border border-slate-700 bg-panel shadow-sm">
-          <img src={item.image} alt={item.title} className="h-44 w-full object-cover" />
+        <div className="flip-card-face !absolute glass-card">
+          <img src={item.image} alt={item.title} className="h-44 w-full object-cover opacity-95" />
           <div className="space-y-3 p-5">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">{frontLabel}</p>
             <h3 className="font-display text-xl font-semibold text-ink">{item.title}</h3>
@@ -27,7 +27,7 @@ function FlipCard({ item, frontLabel = "Card" }) {
           </div>
         </div>
 
-        <div className="flip-card-face flip-card-back rounded-3xl border border-slate-700 bg-gradient-to-br from-slate-900 to-slate-700 p-6 text-white shadow-lift">
+        <div className="flip-card-face flip-card-back !absolute glass-card bg-gradient-to-br from-slate-900/80 to-base/90 p-6 text-white">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accentSoft">{item.time}</p>
           <h3 className="mt-3 font-display text-xl font-semibold">{item.title}</h3>
           <p className="mt-4 text-sm leading-relaxed text-slate-100">{item.description}</p>

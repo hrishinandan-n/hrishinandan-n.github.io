@@ -100,7 +100,7 @@ function ContactSection({ contactForm, site }) {
 
   return (
     <section id="contact" className="section-shell scroll-mt-24">
-      <div className="mx-auto max-w-4xl rounded-3xl border border-slate-700/80 bg-slate-900/70 p-4 shadow-sm backdrop-blur-sm sm:p-6">
+      <div className="glass-surface mx-auto max-w-4xl p-4 sm:p-6">
         <div className="mb-3">
           <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-accent">Contact</p>
           <h2 className="mt-1 font-display text-4xl font-semibold text-ink sm:text-[1.6rem]">
@@ -111,7 +111,7 @@ function ContactSection({ contactForm, site }) {
 
         <form
           onSubmit={handleSubmit}
-          className="section-fade rounded-2xl border border-slate-700 bg-panel/80 p-4 shadow-lift sm:p-5"
+          className="section-fade glass-card p-4 sm:p-5"
         >
           <h3 className="font-display text-lg font-semibold text-ink sm:text-xl">{formMeta.title}</h3>
           <p className="mt-1 text-sm text-slate-300">{formMeta.description}</p>
@@ -127,7 +127,7 @@ function ContactSection({ contactForm, site }) {
                 required
                 value={formState.name}
                 onChange={handleChange}
-                className="mt-1 w-full rounded-xl border border-slate-600 bg-slate-900/85 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-accent"
+                className="mt-1 w-full rounded-xl border border-white/30 bg-white/5 px-3 py-2 text-sm text-slate-100 outline-none backdrop-blur-md transition focus:border-accent"
                 placeholder="Your name"
               />
             </label>
@@ -141,7 +141,7 @@ function ContactSection({ contactForm, site }) {
                 required
                 value={formState.email}
                 onChange={handleChange}
-                className="mt-1 w-full rounded-xl border border-slate-600 bg-slate-900/85 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-accent"
+                className="mt-1 w-full rounded-xl border border-white/30 bg-white/5 px-3 py-2 text-sm text-slate-100 outline-none backdrop-blur-md transition focus:border-accent"
                 placeholder="you@example.com"
               />
             </label>
@@ -155,7 +155,7 @@ function ContactSection({ contactForm, site }) {
                 rows={4}
                 value={formState.message}
                 onChange={handleChange}
-                className="mt-1 w-full rounded-xl border border-slate-600 bg-slate-900/85 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-accent"
+                className="mt-1 w-full rounded-xl border border-white/30 bg-white/5 px-3 py-2 text-sm text-slate-100 outline-none backdrop-blur-md transition focus:border-accent"
                 placeholder="Tell me about your project"
               />
             </label>
@@ -165,7 +165,7 @@ function ContactSection({ contactForm, site }) {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="rounded-full bg-accent px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-65"
+              className="rounded-full bg-accent px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-slate-950 shadow-[0_6px_18px_rgba(184,255,78,0.24)] transition hover:bg-accent/85 disabled:cursor-not-allowed disabled:opacity-65"
             >
               {isSubmitting ? "Sending..." : "Send Message"}
             </button>

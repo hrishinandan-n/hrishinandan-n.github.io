@@ -26,26 +26,20 @@ function CodingStatsSection({ codingStats }) {
           const cardMeta = isGitHubCard
             ? {
                 label: "GitHub",
-                badgeClass: "border-cyan-400/35 bg-cyan-500/10 text-cyan-100",
-                borderClass: "hover:border-cyan-400/45",
-                glowClass: "bg-cyan-400/20"
+                badgeClass: "border-accent/45 bg-accent/15 text-white",
+                borderClass: "hover:border-accent/60"
               }
             : {
                 label: "LeetCode",
-                badgeClass: "border-sky-400/35 bg-sky-500/10 text-sky-100",
-                borderClass: "hover:border-sky-400/45",
-                glowClass: "bg-sky-400/20"
+                badgeClass: "border-accentSoft/45 bg-accentSoft/15 text-accentSoft",
+                borderClass: "hover:border-accentSoft/60"
               };
 
           return (
             <article
               key={board.id}
-              className={`section-fade group relative overflow-hidden rounded-2xl border border-slate-800/90 bg-gradient-to-br from-slate-900/80 via-slate-900/65 to-slate-950/85 p-3.5 backdrop-blur-sm transition duration-300 sm:p-4 ${cardMeta.borderClass}`}
+              className={`section-fade glass-card glass-hover group p-3.5 transition duration-300 sm:p-4 ${cardMeta.borderClass}`}
             >
-              <div
-                className={`pointer-events-none absolute -right-16 -top-16 h-36 w-36 rounded-full blur-3xl ${cardMeta.glowClass}`}
-              />
-
               <div className="relative flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   <p className={`inline-flex rounded-full border px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.14em] ${cardMeta.badgeClass}`}>
@@ -64,7 +58,7 @@ function CodingStatsSection({ codingStats }) {
                     href={board.website}
                     target="_blank"
                     rel="noreferrer"
-                    className="shrink-0 rounded-full border border-slate-700 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.12em] text-slate-200 transition hover:border-accent hover:text-accent"
+                    className="shrink-0 rounded-full border border-white/30 bg-white/5 px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.12em] text-slate-200 transition hover:border-accent hover:text-accent"
                   >
                     Open
                   </a>
@@ -73,7 +67,7 @@ function CodingStatsSection({ codingStats }) {
 
               {isGitHubCard && board.heatmapImage ? (
                 <div className="relative mt-3 space-y-2.5">
-                  <div className="overflow-hidden rounded-xl border border-slate-800 bg-slate-950/75 p-2">
+                  <div className="glass-subcard overflow-hidden p-2">
                     <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-slate-500">
                       Streak
                     </p>
@@ -86,7 +80,7 @@ function CodingStatsSection({ codingStats }) {
                       />
                     </div>
                   </div>
-                  <div className="overflow-hidden rounded-xl border border-slate-800 bg-slate-950/75 p-2">
+                  <div className="glass-subcard overflow-hidden p-2">
                     <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-slate-500">
                       Heatmap
                     </p>
@@ -101,7 +95,7 @@ function CodingStatsSection({ codingStats }) {
                   </div>
                 </div>
               ) : (
-                <div className="relative mt-3 overflow-hidden rounded-xl border border-slate-800 bg-slate-950/75 p-1.5 sm:p-2">
+                <div className="glass-subcard relative mt-3 overflow-hidden p-1.5 sm:p-2">
                   <div
                     className={`flex items-center justify-center ${
                       isLeetCodeCard ? "min-h-[220px] sm:min-h-[236px]" : "min-h-[130px] sm:min-h-[145px]"

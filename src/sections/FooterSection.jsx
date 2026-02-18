@@ -6,7 +6,7 @@ function FooterSection({ footer }) {
   return (
     <footer
       id="footer"
-      className="mt-10 border-t border-slate-700 bg-slate-950/85 pb-4 pt-5 backdrop-blur-sm"
+      className="mt-10 border-t border-white/20 bg-slate-950/55 pb-4 pt-5 backdrop-blur-xl"
     >
       <div className="section-shell grid gap-3 md:grid-cols-[0.7fr_1.3fr] md:items-center">
         <div>
@@ -16,30 +16,24 @@ function FooterSection({ footer }) {
         </div>
 
         <div className="grid gap-2 sm:grid-cols-3">
-          <a
-            href={`mailto:${email}`}
-            className="rounded-xl border border-slate-700 bg-panel/80 px-3 py-2 text-xs transition hover:border-accent"
-          >
+          <div className="glass-subcard px-3 py-2 text-xs">
             <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-accent">Email</p>
             <p className="mt-1 text-slate-200">{email}</p>
-          </a>
+          </div>
 
-          <div className="rounded-xl border border-slate-700 bg-panel/80 px-3 py-2 text-xs">
+          <div className="glass-subcard px-3 py-2 text-xs">
             <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-accent">Office</p>
             <p className="mt-1 text-slate-200">{officeLocation}</p>
           </div>
 
-          <a
-            href={`tel:${phone.replace(/[^+\d]/g, "")}`}
-            className="rounded-xl border border-slate-700 bg-panel/80 px-3 py-2 text-xs transition hover:border-accent"
-          >
+          <div className="glass-subcard px-3 py-2 text-xs">
             <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-accent">Phone</p>
             <p className="mt-1 text-slate-200">{phone}</p>
-          </a>
+          </div>
         </div>
       </div>
 
-      <p className="section-shell mt-3 text-[10px] text-slate-500">
+      <p className="section-shell mt-3 text-center text-[10px] text-slate-500">
         {footer.time} {footer.title}. All rights reserved.
       </p>
     </footer>

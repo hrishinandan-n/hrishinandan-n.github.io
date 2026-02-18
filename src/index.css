@@ -11,11 +11,66 @@ html {
 }
 
 body {
+  position: relative;
+  isolation: isolate;
   margin: 0;
   min-height: 100vh;
   font-family: "Manrope", sans-serif;
-  background-color: #05070d;
-  color: #e5edff;
+  background-color: #040c16;
+  background-image:
+    radial-gradient(circle at 15% 12%, rgba(184, 255, 78, 0.14), transparent 42%),
+    radial-gradient(circle at 86% 14%, rgba(126, 166, 199, 0.16), transparent 48%),
+    radial-gradient(circle at 52% 90%, rgba(255, 255, 255, 0.06), transparent 44%),
+    linear-gradient(180deg, rgba(7, 16, 30, 0.98) 0%, rgba(5, 12, 24, 1) 54%, rgba(3, 9, 18, 1) 100%);
+  background-attachment: fixed;
+  color: #ffffff;
+}
+
+body::before,
+body::after {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: -12% -8%;
+  z-index: -2;
+}
+
+body::before {
+  background:
+    radial-gradient(circle at 8% 9%, rgba(184, 255, 78, 0.12), rgba(184, 255, 78, 0) 8%),
+    radial-gradient(circle at 22% 34%, rgba(126, 166, 199, 0.1), rgba(126, 166, 199, 0) 9%),
+    radial-gradient(circle at 31% 72%, rgba(184, 255, 78, 0.08), rgba(184, 255, 78, 0) 9%),
+    radial-gradient(circle at 46% 18%, rgba(126, 166, 199, 0.09), rgba(126, 166, 199, 0) 8%),
+    radial-gradient(circle at 58% 56%, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0) 8%),
+    radial-gradient(circle at 66% 84%, rgba(184, 255, 78, 0.08), rgba(184, 255, 78, 0) 8%),
+    radial-gradient(circle at 78% 28%, rgba(126, 166, 199, 0.09), rgba(126, 166, 199, 0) 9%),
+    radial-gradient(circle at 92% 66%, rgba(184, 255, 78, 0.08), rgba(184, 255, 78, 0) 8%),
+    radial-gradient(circle at 12% 18%, rgba(184, 255, 78, 0.24), rgba(184, 255, 78, 0) 26%),
+    radial-gradient(circle at 84% 12%, rgba(126, 166, 199, 0.22), rgba(126, 166, 199, 0) 29%),
+    radial-gradient(circle at 18% 78%, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0) 31%),
+    radial-gradient(circle at 76% 82%, rgba(184, 255, 78, 0.17), rgba(184, 255, 78, 0) 30%);
+  filter: blur(74px);
+  opacity: 0.48;
+  mix-blend-mode: screen;
+  animation: body-lightleak-drift 22s ease-in-out infinite;
+}
+
+body::after {
+  inset: -20% -16%;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 12% 46%, rgba(126, 166, 199, 0.08), rgba(126, 166, 199, 0) 10%),
+    radial-gradient(circle at 27% 88%, rgba(184, 255, 78, 0.07), rgba(184, 255, 78, 0) 11%),
+    radial-gradient(circle at 43% 38%, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0) 9%),
+    radial-gradient(circle at 61% 12%, rgba(184, 255, 78, 0.07), rgba(184, 255, 78, 0) 10%),
+    radial-gradient(circle at 83% 42%, rgba(126, 166, 199, 0.08), rgba(126, 166, 199, 0) 10%),
+    linear-gradient(180deg, rgba(3, 8, 16, 0.82) 0%, rgba(4, 10, 20, 0.9) 42%, rgba(4, 10, 18, 0.92) 100%),
+    linear-gradient(124deg, rgba(184, 255, 78, 0.1), rgba(126, 166, 199, 0.12), rgba(184, 255, 78, 0) 70%),
+    linear-gradient(300deg, rgba(255, 255, 255, 0.06), rgba(126, 166, 199, 0.08), rgba(255, 255, 255, 0) 72%);
+  filter: blur(30px);
+  opacity: 0.84;
+  mix-blend-mode: normal;
+  animation: body-lightleak-beam 22s ease-in-out infinite;
 }
 
 .section-shell {
@@ -23,6 +78,14 @@ body {
   width: 100%;
   max-width: 80rem;
   padding-inline: 1rem;
+}
+
+.about-intro-text {
+  color: #f4f8ff !important;
+}
+
+.about-subtext {
+  color: #dce8fa !important;
 }
 
 @media (min-width: 640px) {
@@ -94,4 +157,152 @@ body {
 
 .carousel-scroll::-webkit-scrollbar {
   display: none;
+}
+
+.glass-surface {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(175, 202, 224, 0.25);
+  background: linear-gradient(145deg, rgba(17, 33, 50, 0.58), rgba(7, 16, 30, 0.7));
+  backdrop-filter: blur(16px) saturate(132%);
+  box-shadow: 0 24px 60px rgba(2, 9, 16, 0.58);
+}
+
+.glass-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(166, 194, 218, 0.24);
+  background: linear-gradient(145deg, rgba(16, 30, 46, 0.6), rgba(8, 16, 30, 0.68));
+  backdrop-filter: blur(14px) saturate(132%);
+  box-shadow: 0 20px 54px rgba(2, 8, 15, 0.56);
+}
+
+.glass-subcard {
+  border-radius: 0.8rem;
+  border: 1px solid rgba(162, 190, 213, 0.2);
+  background: linear-gradient(145deg, rgba(20, 38, 58, 0.46), rgba(8, 16, 30, 0.6));
+  backdrop-filter: blur(10px) saturate(125%);
+}
+
+.glass-icon {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.05)),
+    linear-gradient(145deg, rgba(28, 43, 57, 0.56), rgba(6, 15, 26, 0.64));
+  backdrop-filter: blur(12px) saturate(140%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 10px 25px rgba(4, 10, 12, 0.35);
+}
+
+.glass-icon::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(130deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0) 55%);
+  opacity: 0.45;
+}
+
+.glass-surface::before,
+.glass-card::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0));
+  opacity: 0.35;
+}
+
+.glass-surface > *,
+.glass-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.glass-hover {
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-hover:hover {
+  transform: translateY(-5px);
+  border-color: rgba(184, 255, 78, 0.38);
+  box-shadow: 0 28px 70px rgba(5, 14, 20, 0.7);
+}
+
+.lightleak-blob {
+  border-radius: 9999px;
+  filter: blur(84px);
+  opacity: 0.62;
+  mix-blend-mode: screen;
+  animation: lightleak-drift 20s ease-in-out infinite;
+}
+
+.lightleak-cyan {
+  background: radial-gradient(circle at center, rgba(184, 255, 78, 0.72), rgba(184, 255, 78, 0) 66%);
+}
+
+.lightleak-violet {
+  background: radial-gradient(circle at center, rgba(126, 166, 199, 0.76), rgba(126, 166, 199, 0) 66%);
+}
+
+.lightleak-indigo {
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0) 67%);
+}
+
+.lightleak-beam {
+  background: linear-gradient(120deg, rgba(184, 255, 78, 0.45), rgba(126, 166, 199, 0.52), rgba(184, 255, 78, 0));
+  filter: blur(34px);
+  opacity: 0.62;
+  mix-blend-mode: screen;
+  animation: lightleak-shift 16s ease-in-out infinite;
+}
+
+@keyframes lightleak-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(3%, -5%, 0) scale(1.1);
+  }
+}
+
+@keyframes lightleak-shift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-14deg) scale(1);
+  }
+
+  50% {
+    transform: translate3d(3%, 5%, 0) rotate(-8deg) scale(1.06);
+  }
+}
+
+@keyframes body-lightleak-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(2%, -4%, 0) scale(1.06);
+  }
+}
+
+@keyframes body-lightleak-beam {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-6deg) scale(1);
+  }
+
+  50% {
+    transform: translate3d(-2%, 4%, 0) rotate(-2deg) scale(1.05);
+  }
 }

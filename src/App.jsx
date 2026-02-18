@@ -17,21 +17,22 @@ import FooterSection from "./sections/FooterSection";
 
 function App() {
   return (
-    <div className="relative min-h-screen overflow-x-clip bg-base text-ink">
-      <div className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_rgba(34,211,238,0.22),_transparent_42%),radial-gradient(circle_at_bottom_right,_rgba(13,33,72,0.35),_transparent_48%)]" />
+    <div className="relative min-h-screen overflow-x-clip bg-transparent text-ink">
       <Navbar site={data.site} navigation={data.navigation} />
       <main className="space-y-16 pb-10 pt-6 sm:space-y-20">
         <HeroSection hero={data.hero} site={data.site} />
-        <AboutSection aboutMeta={data.aboutMeta} contactSocials={data.contactSocials} />
         <AchievementsSection achievements={data.achievements} />
+        <AboutSection aboutMeta={data.aboutMeta} contactSocials={data.contactSocials} />
+        <div className="section-shell grid gap-10 lg:grid-cols-2 lg:items-start">
+          <EducationSection education={data.education} compact />
+          <ExperienceSection experience={data.experience} compact />
+        </div>
         <ServicesSection services={data.services} />
         <ProjectsSection projects={data.projects} />
         <BlogsSection blogs={data.blogs} />
-        <EducationSection education={data.education} />
-        <ExperienceSection experience={data.experience} />
         <CertificationsSection certifications={data.certifications} />
         <TalksSection talks={data.talks} />
-        <PodcastsSection podcasts={data.podcasts} />
+        {/* <PodcastsSection podcasts={data.podcasts} /> */}
         <CodingStatsSection codingStats={data.codingStats} />
         <ContactSection
           contactForm={data.contactForm}

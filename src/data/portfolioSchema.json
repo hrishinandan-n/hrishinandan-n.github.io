@@ -62,7 +62,13 @@
       "type": "object",
       "required": ["intro", "cvLabel", "cvUrl"],
       "properties": {
+        "heading": { "type": "string" },
+        "subtitle": { "type": "string" },
         "intro": { "type": "string" },
+        "focusAreas": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
         "cvLabel": { "type": "string" },
         "cvUrl": { "type": "string" }
       }
@@ -119,13 +125,15 @@
         "image": { "type": "string" },
         "title": { "type": "string" },
         "time": { "type": "string" },
-        "description": { "type": "string" }
+        "description": { "type": "string" },
+        "cgpa": { "type": "string" }
       }
     },
     "richItem": {
       "allOf": [{ "$ref": "#/$defs/baseItem" }],
       "type": "object",
       "properties": {
+        "iconPath": { "type": "string" },
         "github": { "type": "string" },
         "website": { "type": "string" },
         "referenceLabel": { "type": "string" },
