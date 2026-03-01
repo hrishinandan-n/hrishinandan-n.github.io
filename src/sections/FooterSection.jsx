@@ -6,11 +6,10 @@ function FooterSection({ footer }) {
   return (
     <footer
       id="footer"
-      className="mt-10 border-t border-white/20 bg-slate-950/55 pb-4 pt-5 backdrop-blur-xl"
+      className="perf-section mt-10 border-t border-white/20 bg-slate-950/55 pb-4 pt-5 backdrop-blur-xl"
     >
       <div className="section-shell grid gap-3 md:grid-cols-[0.7fr_1.3fr] md:items-center">
         <div>
-          {/* <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-accent">Footer</p> */}
           <h2 className="mt-1 font-display text-xl font-bold text-ink">{footer.title}</h2>
           <p className="text-xs text-slate-400">{footer.description}</p>
         </div>

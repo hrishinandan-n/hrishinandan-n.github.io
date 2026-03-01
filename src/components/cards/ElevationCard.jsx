@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import OptimizedImage from "../common/OptimizedImage";
 
 function ElevationCard({ item, enableImagePopup = false, showCgpa = false }) {
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
@@ -42,17 +43,23 @@ function ElevationCard({ item, enableImagePopup = false, showCgpa = false }) {
             className={`mb-5 block w-full overflow-hidden rounded-2xl border border-white/20 transition duration-300 ${accentToken.imageBorder}`}
             aria-label={`Open ${item.title} image`}
           >
-            <img
+            <OptimizedImage
               src={item.image}
               alt={item.title}
               className="h-40 w-full object-cover transition duration-500 group-hover:scale-[1.03] group-hover:brightness-110"
+              width={720}
+              height={440}
+              sizes="(min-width: 1280px) 24vw, (min-width: 768px) 47vw, 100vw"
             />
           </button>
         ) : (
-          <img
+          <OptimizedImage
             src={item.image}
             alt={item.title}
             className={`mb-5 w-full rounded-2xl border border-white/15 object-cover transition duration-500 group-hover:scale-[1.02] ${imageHeightClassName}`}
+            width={720}
+            height={420}
+            sizes="(min-width: 1024px) 32vw, (min-width: 640px) 48vw, 100vw"
           />
         )}
 
@@ -71,7 +78,7 @@ function ElevationCard({ item, enableImagePopup = false, showCgpa = false }) {
           <a
             href={item.website}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className={`mt-4 inline-flex rounded-full border px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.13em] transition ${accentToken.link}`}
           >
             {item.referenceLabel || "Reference"}
@@ -88,17 +95,14 @@ function ElevationCard({ item, enableImagePopup = false, showCgpa = false }) {
           onClick={() => setIsPreviewOpen(false)}
         >
           <div className="relative max-h-[90vh] w-full max-w-4xl" onClick={(event) => event.stopPropagation()}>
-            <button
-              type="button"
-              onClick={() => setIsPreviewOpen(false)}
-              className="absolute right-2 top-2 z-10 rounded-full border border-slate-500 bg-slate-950/90 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-slate-100"
-            >
-              Close
-            </button>
-            <img
+            <OptimizedImage
               src={item.image}
               alt={item.title}
               className="max-h-[90vh] w-full rounded-2xl border border-slate-600 object-contain"
+              width={1400}
+              height={900}
+              loading="eager"
+              fetchPriority="high"
             />
           </div>
         </div>

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "talk-2",
+    "image": "/assets/talks/talk-flask.webp",
+    "title": "Web Development using Flask",
+    "time": "2026 February 25",
+    "description": "3 days workshop at Vimal Jyothi Engineering College, Chemperi"
+  },
+  {
+    "id": "talk-1",
+    "image": "/assets/talks/talk-react.webp",
+    "title": "Cybersecurity and Ethical Hacking",
+    "time": "2025 September 15",
+    "description": "3 days workshop at Vimal Jyothi Engineering College, Chemperi"
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "id": "skills-1",
+  "headline": "",
+  "categories": [
+    {
+      "id": "skills-ml",
+      "title": "Machine Learning",
+      "items": [
+        {
+          "id": "skill-ml-3",
+          "name": "TensorFlow"
+        },
+        {
+          "id": "skill-ml-2",
+          "name": "Scikit-learn"
+        },
+        {
+          "id": "skill-ml-1",
+          "name": "Python"
+        }
+      ]
+    },
+    {
+      "id": "skills-backend-api",
+      "title": "Backend & APIs",
+      "items": [
+        {
+          "id": "skill-be-1",
+          "name": "Flask"
+        },
+        {
+          "id": "skill-be-2",
+          "name": "Django"
+        },
+        {
+          "id": "skill-be-3",
+          "name": "Django Rest Framework"
+        }
+      ]
+    },
+    {
+      "id": "skills-frontend",
+      "title": "Frontend",
+      "items": [
+        {
+          "id": "skill-fe-1",
+          "name": "React"
+        },
+        {
+          "id": "skill-fe-3",
+          "name": "CSS"
+        },
+        {
+          "id": "skill-fe-4",
+          "name": "HTML"
+        }
+      ]
+    },
+    {
+      "id": "skills-tools",
+      "title": "Tools & Platforms",
+      "items": [
+        {
+          "id": "skill-tool-1",
+          "name": "Git/GitHub"
+        },
+        {
+          "id": "skill-tool-2",
+          "name": "Jupyter Notebook"
+        },
+        {
+          "id": "skill-tool-3",
+          "name": "Google Colab"
+        }
+      ]
+    }
+  ]
+}

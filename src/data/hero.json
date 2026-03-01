@@ -1,0 +1,15 @@
+{
+  "id": "hero-1",
+  "image": "/assets/hero/hero-portrait.webp",
+  "title": "Hrishinandan N",
+  "time": "Available for 2026 Collaborations",
+  "description": "Patent Co-Inventor - CS Engineer - Technical Writer - Workshop Mentor",
+  "primaryCta": {
+    "label": "View Projects",
+    "href": "#projects"
+  },
+  "secondaryCta": {
+    "label": "Contact Me",
+    "href": "#contact"
+  }
+}

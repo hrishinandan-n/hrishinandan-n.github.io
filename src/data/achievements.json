@@ -1,0 +1,47 @@
+[
+  {
+    "id": "achievement-5",
+    "image": "/assets/achievements/RP-02.webp",
+    "title": "Invited Speaker at My Alma Mater",
+    "time": "2026 February",
+    "description": "Conducted a 3 day workshop on Web Development using Flask.",
+    "website": "",
+    "referenceLabel": "View"
+  },
+  {
+    "id": "achievement-4",
+    "image": "/assets/achievements/BP-01.webp",
+    "title": "Best Performer - Remote Batch",
+    "time": "2026 January",
+    "description": "Managed to complete all tasks and reviews within deadline.",
+    "website": "https://www.linkedin.com/posts/hrishinandan_remotework-professionalgrowth-recognition-activity-7426844900509310976-T6iF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+    "referenceLabel": "View"
+  },
+  {
+    "id": "achievement-3",
+    "image": "/assets/achievements/PT-01.webp",
+    "title": "Patent for BTech Project",
+    "time": "2025 December",
+    "description": "Patent published for project \"Opticmate A Smart Blind Assistant\"",
+    "website": "https://www.linkedin.com/posts/hrishinandan_assistivetech-patentpublished-innovation-activity-7406543659858321408-kxZN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+    "referenceLabel": "View"
+  },
+  {
+    "id": "achievement-2",
+    "image": "/assets/achievements/RP-01.webp",
+    "title": "Invited Speaker at My Alma Mater",
+    "time": "2025 September",
+    "description": "Conducted a 3 day workshop on Cybersecurity and Ethical Hacking.",
+    "website": "https://www.linkedin.com/posts/hrishinandan_cybersecurity-ethicalhacking-knowledgesharing-activity-7376262121489125376-Vl8r?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+    "referenceLabel": "View"
+  },
+  {
+    "id": "achievement-1",
+    "image": "/assets/achievements/BC-01.webp",
+    "title": "Best Coordinator",
+    "time": "2025 August",
+    "description": "Coordinated activies to improve communication of a crowd.",
+    "website": "https://www.linkedin.com/posts/hrishinandan_leadership-communication-recognition-activity-7371537108018266112-LpMy?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
+    "referenceLabel": "View"
+  }
+]

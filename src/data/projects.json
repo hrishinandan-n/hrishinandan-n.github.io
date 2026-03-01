@@ -1,0 +1,22 @@
+[
+  {
+    "id": "project-2",
+    "image": "/assets/projects/project-02.webp",
+    "title": "OPTICMATE: A Smart Blind Assistant",
+    "time": "April 2024",
+    "description": "A voice-controlled assistive system for visually impaired individuals, enabling real-time object, person, and text recognition with emergency support and live location sharing for enhanced safety and independence.",
+    "github": "https://github.com/hrishinandan-n/Opticmate-Smart-Blind-Assistant",
+    "website": "",
+    "highlighted": false
+  },
+  {
+    "id": "project-1",
+    "image": "/assets/projects/project-01.webp",
+    "title": "Intelligent Animal Detection",
+    "time": "March 2023",
+    "description": "Completed as a mini-project during my college studies, this system implements real-time animal detection using a CNN model built with TensorFlow and Keras, with OpenCV handling the webcam feed.",
+    "github": "https://github.com/hrishinandan-n/Intelligent-Animal-Detection",
+    "website": "",
+    "highlighted": false
+  }
+]

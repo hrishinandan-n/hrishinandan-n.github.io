@@ -16,8 +16,8 @@ const DEFAULT_FORM_META = {
   errorMessage: "Could not submit your message right now."
 };
 
-function ContactSection({ contactForm, site }) {
-  const formMeta = contactForm || DEFAULT_FORM_META;
+function ContactSection({ contactForm }) {
+  const formMeta = { ...DEFAULT_FORM_META, ...(contactForm || {}) };
   const [formState, setFormState] = useState(INITIAL_FORM_STATE);
   const [status, setStatus] = useState({ type: "idle", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -40,7 +40,7 @@ function ContactSection({ contactForm, site }) {
     if (!hasEndpoint) {
       setStatus({
         type: "error",
-        message: "Set your Apps Script web app URL in portfolioData.json before submitting."
+        message: "Set your Apps Script web app URL in src/data/contactForm.json before submitting."
       });
       return;
     }
@@ -86,7 +86,6 @@ function ContactSection({ contactForm, site }) {
       });
     } catch (error) {
       const detail = error?.message ? ` (${error.message})` : "";
-      console.error("Contact form submission error:", error);
       setStatus({
         type: "error",
         message: `${formMeta.errorMessage ||
@@ -99,23 +98,26 @@ function ContactSection({ contactForm, site }) {
   };
 
   return (
-    <section id="contact" className="section-shell scroll-mt-24">
+    <section id="contact" className="section-shell perf-section scroll-mt-24">
       <div className="glass-surface mx-auto max-w-4xl p-4 sm:p-6">
         <div className="mb-3">
           <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-accent">Contact</p>
           <h2 className="mt-1 font-display text-4xl font-semibold text-ink sm:text-[1.6rem]">
             Drop Me a Message
           </h2>
-          {/* <p className="mt-1 text-sm text-slate-300">{site.tagline}</p> */}
         </div>
 
         <form
           onSubmit={handleSubmit}
           className="section-fade glass-card p-4 sm:p-5"
         >
-          <h3 className="font-display text-lg font-semibold text-ink sm:text-xl">{formMeta.title}</h3>
-          <p className="mt-1 text-sm text-slate-300">{formMeta.description}</p>
-          <p className="mt-1 text-[11px] uppercase tracking-[0.15em] text-accent">{formMeta.time}</p>
+          {formMeta.title ? (
+            <h3 className="font-display text-lg font-semibold text-ink sm:text-xl">{formMeta.title}</h3>
+          ) : null}
+          {formMeta.description ? <p className="mt-1 text-sm text-slate-300">{formMeta.description}</p> : null}
+          {formMeta.time ? (
+            <p className="mt-1 text-[11px] uppercase tracking-[0.15em] text-accent">{formMeta.time}</p>
+          ) : null}
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <label className="block text-sm font-semibold text-slate-200" htmlFor="contact-name">
@@ -125,6 +127,7 @@ function ContactSection({ contactForm, site }) {
                 name="name"
                 type="text"
                 required
+                autoComplete="name"
                 value={formState.name}
                 onChange={handleChange}
                 className="mt-1 w-full rounded-xl border border-white/30 bg-white/5 px-3 py-2 text-sm text-slate-100 outline-none backdrop-blur-md transition focus:border-accent"
@@ -139,6 +142,7 @@ function ContactSection({ contactForm, site }) {
                 name="email"
                 type="email"
                 required
+                autoComplete="email"
                 value={formState.email}
                 onChange={handleChange}
                 className="mt-1 w-full rounded-xl border border-white/30 bg-white/5 px-3 py-2 text-sm text-slate-100 outline-none backdrop-blur-md transition focus:border-accent"

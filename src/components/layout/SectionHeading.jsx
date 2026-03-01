@@ -1,4 +1,6 @@
 function SectionHeading({ eyebrow, title, description }) {
+  const semanticHeading = title || eyebrow;
+
   return (
     <div className="mb-8 max-w-2xl space-y-3 sm:mb-10">
       {eyebrow ? (
@@ -6,9 +8,8 @@ function SectionHeading({ eyebrow, title, description }) {
           {eyebrow}
         </p>
       ) : null}
-      <h2 className="font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">
-        {title}
-      </h2>
+      {title ? <h2 className="font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">{title}</h2> : null}
+      {!title && semanticHeading ? <h2 className="sr-only">{semanticHeading}</h2> : null}
       {description ? (
         <p className="about-subtext text-sm leading-relaxed sm:text-base">{description}</p>
       ) : null}

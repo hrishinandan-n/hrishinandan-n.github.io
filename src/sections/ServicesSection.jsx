@@ -3,7 +3,7 @@ import SectionHeading from "../components/layout/SectionHeading";
 
 function ServicesSection({ services }) {
   return (
-    <section id="services" className="section-shell scroll-mt-24">
+    <section id="services" className="section-shell perf-section scroll-mt-24">
       <SectionHeading
         eyebrow="Services"
         title="Interactive service cards"

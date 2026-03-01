@@ -1,8 +1,13 @@
-import { useRef, useState } from "react";
+import { useRef } from "react";
 
-function CarouselTrack({ items, renderItem, ariaLabel }) {
+function CarouselTrack({
+  items,
+  renderItem,
+  ariaLabel,
+  itemClassName = "w-[85%] shrink-0 snap-start sm:w-[58%] lg:w-[35%]"
+}) {
   const trackRef = useRef(null);
-  const [touchStartX, setTouchStartX] = useState(null);
+  const touchStartXRef = useRef(null);
 
   const moveCarousel = (direction) => {
     const element = trackRef.current;
@@ -19,20 +24,20 @@ function CarouselTrack({ items, renderItem, ariaLabel }) {
   };
 
   const handleTouchStart = (event) => {
-    setTouchStartX(event.changedTouches[0].clientX);
+    touchStartXRef.current = event.changedTouches[0].clientX;
   };
 
   const handleTouchEnd = (event) => {
-    if (touchStartX === null) {
+    if (touchStartXRef.current === null) {
       return;
     }
 
-    const delta = touchStartX - event.changedTouches[0].clientX;
+    const delta = touchStartXRef.current - event.changedTouches[0].clientX;
     if (Math.abs(delta) > 45) {
       moveCarousel(delta > 0 ? 1 : -1);
     }
 
-    setTouchStartX(null);
+    touchStartXRef.current = null;
   };
 
   return (
@@ -53,8 +58,8 @@ function CarouselTrack({ items, renderItem, ariaLabel }) {
         onTouchEnd={handleTouchEnd}
         aria-label={ariaLabel}
       >
-        {items.map((item) => (
-          <div key={item.id} className="w-[85%] shrink-0 snap-start sm:w-[58%] lg:w-[35%]">
+        {items.map((item, index) => (
+          <div key={`${item.id || "item"}-${index}`} className={itemClassName}>
             {renderItem(item)}
           </div>
         ))}

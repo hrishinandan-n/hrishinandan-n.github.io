@@ -1,0 +1,44 @@
+[
+  {
+    "id": "social-linkedin",
+    "iconPath": "/assets/social/linkedin.svg",
+    "title": "LinkedIn",
+    "website": "https://linkedin.com/in/hrishinandan"
+  },
+  {
+    "id": "social-github",
+    "iconPath": "/assets/social/github.svg",
+    "title": "GitHub",
+    "website": "https://github.com/hrishinandan-n"
+  },
+  {
+    "id": "social-x",
+    "iconPath": "/assets/social/x.svg",
+    "title": "X",
+    "website": "https://x.com/hrishinandan_n"
+  },
+  {
+    "id": "social-medium",
+    "iconPath": "/assets/social/medium.svg",
+    "title": "Medium",
+    "website": "https://medium.com/@hrishinandan"
+  },
+  {
+    "id": "social-credly",
+    "iconPath": "/assets/social/credly.svg",
+    "title": "Credly",
+    "website": "https://www.credly.com/users/hrishinandan_n"
+  },
+  {
+    "id": "social-leetcode",
+    "iconPath": "/assets/social/leetcode.svg",
+    "title": "LeetCode",
+    "website": "https://leetcode.com/u/hrishinandan_n/"
+  },
+  {
+    "id": "social-kaggle",
+    "iconPath": "/assets/social/kaggle.svg",
+    "title": "Kaggle",
+    "website": "https://www.kaggle.com/hrishinandankaggle"
+  }
+]

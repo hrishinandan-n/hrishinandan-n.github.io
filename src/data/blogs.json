@@ -1,0 +1,112 @@
+[
+  {
+    "id": "blog-11",
+    "image": "/assets/blogs/blog-11.webp",
+    "title": "Classification Algorithms in Machine Learning: Logistic Regression, KNN, Decision Trees & SVM Explained",
+    "time": "27 January 2026",
+    "description": "Machine Learning Algorithms Classification",
+    "category": "Machine Learning",
+    "website": "https://medium.com/@hrishinandan/classification-algorithms-in-machine-learning-logistic-regression-knn-decision-trees-svm-4c1274b78ff0",
+    "highlighted": false
+  },
+  {
+    "id": "blog-10",
+    "image": "/assets/blogs/blog-10.webp",
+    "title": "Regression: Linear, Polynomial, Ridge, and LASSO Regression",
+    "time": "08 January 2026",
+    "description": "Machine Learning Algorithms Regression",
+    "category": "Machine Learning",
+    "website": "https://medium.com/@hrishinandan/regression-linear-polynomial-ridge-and-lasso-regression-df955c9997a2",
+    "highlighted": false
+  },
+  {
+    "id": "blog-9",
+    "image": "/assets/blogs/blog-9.webp",
+    "title": "A Beginner’s Guide to Data Preprocessing in Machine Learning",
+    "time": "05 December 2025",
+    "description": "A Comprehensive Syntax Cheat Sheet for Data Preprocessing in Python",
+    "category": "Data Science",
+    "website": "https://medium.com/@hrishinandan/a-beginners-guide-to-data-preprocessing-in-machine-learning-4188b82776e0",
+    "highlighted": false
+  },
+  {
+    "id": "blog-8",
+    "image": "/assets/blogs/blog-8.webp",
+    "title": "Advanced Django: REST API, Authentication, and Deployment",
+    "time": "27 November 2025",
+    "description": "Introduction to Django Part 2",
+    "category": "Django",
+    "website": "https://medium.com/@hrishinandan/advanced-django-rest-api-authentication-and-deployment-a0198604096b",
+    "highlighted": false
+  },
+  {
+    "id": "blog-7",
+    "image": "/assets/blogs/blog-7.webp",
+    "title": "Introduction to Django: Models, Views, Templates, URL Routing",
+    "time": "20 November 2025",
+    "description": "Introduction to Django Part 1",
+    "category": "Django",
+    "website": "https://medium.com/@hrishinandan/introduction-to-django-models-views-templates-url-routing-983a9d5f2ef6",
+    "highlighted": false
+  },
+  {
+    "id": "blog-6",
+    "image": "/assets/blogs/blog-6.webp",
+    "title": "Basics of Data Structures: Stack, Queue, Hash Table, and Tree",
+    "time": "04 November 2025",
+    "description": "Data Structures and Algorithms Part 3",
+    "category": "DSA",
+    "website": "https://medium.com/@hrishinandan/basics-of-data-structures-stack-queue-hash-table-and-tree-bc0819d25588",
+    "highlighted": false
+  },
+  {
+    "id": "blog-5",
+    "image": "/assets/blogs/blog-5.webp",
+    "title": "Understanding Sorting Algorithms and Their Approaches",
+    "time": "28 October 2025",
+    "description": "Data Structures and Algorithms Part 2",
+    "category": "DSA",
+    "website": "https://medium.com/@hrishinandan/understanding-sorting-algorithms-and-their-approaches-2d682d4c0b12",
+    "highlighted": false
+  },
+  {
+    "id": "blog-4",
+    "image": "/assets/blogs/blog-4.webp",
+    "title": "Basics of Data Structures and Algorithms: Arrays, Linked Lists, and Complexity Explained",
+    "time": "23 August 2025",
+    "description": "Data Structures and Algorithms Part 1",
+    "category": "DSA",
+    "website": "https://medium.com/@hrishinandan/basics-of-data-structures-and-algorithms-arrays-linked-lists-and-complexity-explained-a24a82957e52",
+    "highlighted": false
+  },
+  {
+    "id": "blog-3",
+    "image": "/assets/blogs/blog-3.webp",
+    "title": "Essential Probability Concepts for Machine Learning Beginners",
+    "time": "26 July 2025",
+    "description": "What is Probability?",
+    "category": "Machine Learning",
+    "website": "https://medium.com/@hrishinandan/essential-probability-concepts-for-machine-learning-beginners-e349803bdfd3",
+    "highlighted": false
+  },
+  {
+    "id": "blog-2",
+    "image": "/assets/blogs/blog-2.webp",
+    "title": "Understanding Principal Component Analysis: Why and How to Use It",
+    "time": "17 July 2025",
+    "description": "What is Dimensionality Reduction ?",
+    "category": "Mathematics",
+    "website": "https://medium.com/@hrishinandan/understanding-principal-component-analysis-why-and-how-to-use-it-65d7acd5e481",
+    "highlighted": false
+  },
+  {
+    "id": "blog-1",
+    "image": "/assets/blogs/blog-1.webp",
+    "title": "Linear Algebra for Machine Learning: A Beginner's Guide",
+    "time": "15 July 2025",
+    "description": "What is Machine Learning ?",
+    "category": "Mathematics",
+    "website": "https://medium.com/@hrishinandan/linear-algebra-for-machine-learning-a-beginners-guide-766b47312a7e",
+    "highlighted": false
+  }
+]

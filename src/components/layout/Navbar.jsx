@@ -22,7 +22,10 @@ function Navbar({ site, navigation }) {
           Menu
         </button>
 
-        <nav className="carousel-scroll hidden max-w-[68vw] items-center gap-4 overflow-x-auto whitespace-nowrap md:flex">
+        <nav
+          aria-label="Primary"
+          className="carousel-scroll hidden max-w-[68vw] items-center gap-4 overflow-x-auto whitespace-nowrap md:flex"
+        >
           {navigation.map((item) => (
             <a
               key={item.id}
@@ -36,7 +39,7 @@ function Navbar({ site, navigation }) {
       </div>
 
       {isOpen ? (
-        <nav className="section-shell flex flex-col gap-1 pb-4 md:hidden">
+        <nav aria-label="Mobile" className="section-shell flex flex-col gap-1 pb-4 md:hidden">
           {navigation.map((item) => (
             <a
               key={item.id}

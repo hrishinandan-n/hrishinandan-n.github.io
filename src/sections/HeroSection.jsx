@@ -1,3 +1,5 @@
+import OptimizedImage from "../components/common/OptimizedImage";
+
 function HeroSection({ hero, site }) {
   return (
     <section id="hero" className="section-shell section-fade scroll-mt-24 pb-8 pt-24 sm:pb-10 sm:pt-28">
@@ -10,7 +12,6 @@ function HeroSection({ hero, site }) {
             {hero.title}
           </h1>
           <p className="text-base font-semibold text-slate-300 sm:text-lg">{hero.description}</p>
-          {/* <p className="max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-lg">{hero.time}</p> */}
           <div className="flex flex-wrap gap-3">
             <a
               href={hero.primaryCta.href}
@@ -24,16 +25,20 @@ function HeroSection({ hero, site }) {
             >
               {hero.secondaryCta.label}
             </a>
-            
           </div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">{site.location}</p>
         </div>
 
         <div className="relative">
-          <img
+          <OptimizedImage
             src={hero.image}
             alt={hero.title}
             className="relative h-[22rem] w-full rounded-[1.75rem] border border-white/30 object-cover shadow-lift sm:h-[27rem]"
+            width={920}
+            height={1080}
+            sizes="(min-width: 1024px) 35vw, 100vw"
+            loading="eager"
+            fetchPriority="high"
           />
         </div>
       </div>

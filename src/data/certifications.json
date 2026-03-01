@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cert-1",
+    "image": "/assets/certifications/certificate-2.webp",
+    "title": "AI Appreciate",
+    "time": "2025",
+    "category": "certificate",
+    "verifyUrl": ""
+  },
+  {
+    "id": "cert-2",
+    "image": "/assets/certifications/certificate-3.webp",
+    "title": "AI Aware",
+    "time": "2025",
+    "category": "certificate",
+    "verifyUrl": ""
+  },
+  {
+    "id": "cert-3",
+    "image": "/assets/certifications/certificate-1.webp",
+    "title": "Career Essentials in Generative AI",
+    "time": "2023",
+    "category": "certificate",
+    "verifyUrl": ""
+  },
+  {
+    "id": "cert-4",
+    "image": "/assets/certifications/certificate-4.webp",
+    "title": "Saksharatha AI",
+    "time": "2025",
+    "category": "certificate",
+    "verifyUrl": ""
+  },
+  {
+    "id": "cert-5",
+    "image": "/assets/certifications/certificate-5.webp",
+    "title": "Shell Programming",
+    "time": "2021",
+    "category": "certificate",
+    "verifyUrl": ""
+  },
+  {
+    "id": "badge-1",
+    "image": "/assets/certifications/badge-1.webp",
+    "title": "AI Appreciate",
+    "time": "2025",
+    "category": "badge",
+    "verifyUrl": ""
+  },
+  {
+    "id": "badge-2",
+    "image": "/assets/certifications/badge-2.webp",
+    "title": "AI Aware",
+    "time": "2025",
+    "category": "badge",
+    "verifyUrl": ""
+  },
+  {
+    "id": "badge-3",
+    "image": "/assets/certifications/badge-3.webp",
+    "title": "ML Foundations",
+    "time": "2024",
+    "category": "badge",
+    "verifyUrl": ""
+  }
+]

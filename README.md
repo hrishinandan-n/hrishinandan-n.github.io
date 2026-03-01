@@ -1,6 +1,6 @@
 # React Portfolio (JSON-Driven)
 
-A fully responsive frontend-only portfolio website built with React and Tailwind CSS, now using a dark visual theme.
+Responsive portfolio frontend built with React + Tailwind CSS.
 
 ## Stack
 
@@ -8,32 +8,32 @@ A fully responsive frontend-only portfolio website built with React and Tailwind
 - Vite
 - Tailwind CSS
 
-## Data-Driven Architecture
+## Data Source
 
-All editable content is stored in one file:
+Editable content is split by section in:
 
-- `/Users/hrishinandanmacbook/Documents/New project/src/data/portfolioData.json`
+- `/Users/hrishinandanmacbook/Documents/New project/src/data/*.json`
 
-Schema reference:
+Runtime aggregation entry:
+
+- `/Users/hrishinandanmacbook/Documents/New project/src/data/index.js`
+
+Schema reference (aggregate shape):
 
 - `/Users/hrishinandanmacbook/Documents/New project/src/data/portfolioSchema.json`
 
-## Contact Form (Apps Script + Sheet)
+## Contact Form (Apps Script + Google Sheet)
 
-The contact form is in:
+Form component:
 
 - `/Users/hrishinandanmacbook/Documents/New project/src/sections/ContactSection.jsx`
 
-Configure these fields in:
+Configure in `/Users/hrishinandanmacbook/Documents/New project/src/data/contactForm.json`:
 
-- `/Users/hrishinandanmacbook/Documents/New project/src/data/portfolioData.json` under `contactForm`
+- `appScriptUrl`
+- `sheetId`
 
-Required keys:
-
-- `appScriptUrl`: your deployed Google Apps Script Web App URL
-- `sheetId`: your target Google Sheet ID
-
-The form submits:
+Submitted payload:
 
 - `name`
 - `email`
@@ -42,49 +42,36 @@ The form submits:
 - `source`
 - `submittedAt`
 
-## Card Variants Implemented
-
-1. Flip Cards
-- Used in Services and Certifications
-- File: `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/FlipCard.jsx`
-
-2. Carousel Cards
-- Used in Projects, Blogs, and Podcasts
-- Files:
-  - `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/CarouselTrack.jsx`
-  - `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/CarouselCard.jsx`
-
-3. Grid Elevation Cards
-- Used in Achievements and Education
-- File: `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/ElevationCard.jsx`
-
-4. Timeline Cards
-- Used in Experience and Talks
-- File: `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/TimelineCard.jsx`
-
-5. Image Overlay Cards
-- Used for highlighted Projects and Blogs
-- File: `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/OverlayCard.jsx`
-
-6. Glassmorphism Cards
-- Used in About and Contact
-- File: `/Users/hrishinandanmacbook/Documents/New project/src/components/cards/GlassCard.jsx`
-
-## Sections Included
+## Current Sections
 
 - Hero
 - About
 - Achievements
+- Education
+- Experience
 - Services
 - Projects
 - Blogs
-- Education
-- Experience
 - Certifications
 - Talks
-- Podcasts
 - Contact
 - Footer
+
+## SEO + Performance Optimizations
+
+- Added enriched SEO metadata (Open Graph, Twitter cards, robots, keywords, canonical)
+- Added structured data (`application/ld+json`) for person profile discovery
+- Added `public/robots.txt` and `public/site.webmanifest`
+- Preloaded hero image for better LCP
+- Centralized image optimization via:
+  - lazy-loading
+  - async decoding
+  - fetch priority controls
+  - explicit width/height to reduce CLS
+- Added `content-visibility` for below-the-fold sections to reduce initial render cost
+- Added reduced-motion handling for accessibility and paint efficiency
+- Added skip-link and improved semantic heading support for better crawl/accessibility quality
+- Hardened outbound links with `rel="noopener noreferrer"`
 
 ## Run
 
@@ -99,3 +86,12 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## Lighthouse Notes
+
+- Run Lighthouse against `npm run preview` (production bundle), not `npm run dev`.
+- Dev server disables or alters some browser optimizations (for HMR), which can trigger false negatives for:
+  - back/forward cache
+  - compression
+  - render path timings
+- Response compression (`gzip`/`brotli`) must be enabled by your deployment host/CDN.

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "service-1",
+    "image": "/assets/services/service-01.webp",
+    "title": "Machine Learning Model Development",
+    "time": "",
+    "description": "Build, train, and optimize predictive models."
+  },
+  {
+    "id": "service-2",
+    "image": "/assets/services/service-02.webp",
+    "title": "Data Preprocessing & Feature Engineering",
+    "time": "",
+    "description": "Clean, transform, and prepare data for modeling."
+  },
+  {
+    "id": "service-3",
+    "image": "/assets/blogs/blog-3.webp",
+    "title": "Deep Learning Solutions",
+    "time": "Ongoing",
+    "description": "Neural networks for vision, NLP, and time-series tasks."
+  },
+  {
+    "id": "service-4",
+    "image": "/assets/blogs/blog-4.webp",
+    "title": "Model Deployment & MLOps",
+    "time": "Upcoming",
+    "description": "API development, Docker, and cloud deployment."
+  },
+  {
+    "id": "service-5",
+    "image": "/assets/services/service-05.webp",
+    "title": "AI Integration into Web Apps",
+    "time": "Upcoming",
+    "description": "Integrate ML models with Django/Flask-based applications.."
+  }
+]

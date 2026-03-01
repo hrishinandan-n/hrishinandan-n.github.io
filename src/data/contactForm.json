@@ -1,0 +1,7 @@
+{
+  "id": "contact-form-1",
+  "appScriptUrl": "https://script.google.com/macros/s/AKfycby1PbW8BmQspg7pyfPo51XrohP5bJo6wepSAuvhN4RRcuZA9wxg_txnwVbFkhB0KTiuZQ/exec",
+  "sheetId": "1M_1r8einx9mrNaj6G3lBsIn--GBgxreTJ02DOTMqmbU",
+  "successMessage": "Thanks for reaching out.",
+  "errorMessage": "Submission failed."
+}
