@@ -1,9 +1,18 @@
 [
   {
+    "id": "achievement-6",
+    "image": "/assets/achievements/BC-02.webp",
+    "title": "Best Coordinator",
+    "time": "2026 February",
+    "description": "Coordinated activities to improve communication of a crowd through online mode.",
+    "website": "",
+    "referenceLabel": "View"
+  },
+  {
     "id": "achievement-5",
     "image": "/assets/achievements/RP-02.webp",
     "title": "Invited Speaker at My Alma Mater",
-    "time": "2026 February",
+    "time": "2026 February 25",
     "description": "Conducted a 3 day workshop on Web Development using Flask.",
     "website": "",
     "referenceLabel": "View"
@@ -30,7 +39,7 @@
     "id": "achievement-2",
     "image": "/assets/achievements/RP-01.webp",
     "title": "Invited Speaker at My Alma Mater",
-    "time": "2025 September",
+    "time": "2025 September 15",
     "description": "Conducted a 3 day workshop on Cybersecurity and Ethical Hacking.",
     "website": "https://www.linkedin.com/posts/hrishinandan_cybersecurity-ethicalhacking-knowledgesharing-activity-7376262121489125376-Vl8r?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
     "referenceLabel": "View"
@@ -40,7 +49,7 @@
     "image": "/assets/achievements/BC-01.webp",
     "title": "Best Coordinator",
     "time": "2025 August",
-    "description": "Coordinated activies to improve communication of a crowd.",
+    "description": "Coordinated activities to improve communication of a crowd from Banglore Hub.",
     "website": "https://www.linkedin.com/posts/hrishinandan_leadership-communication-recognition-activity-7371537108018266112-LpMy?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAb2ZUBksW_bWeiT_syyMnkztaDxQYW6N4",
     "referenceLabel": "View"
   }

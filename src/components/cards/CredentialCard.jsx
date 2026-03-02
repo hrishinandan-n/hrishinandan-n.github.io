@@ -78,7 +78,7 @@ function CertificateCard({ item }) {
               href={item.verifyUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex rounded-full border border-accent/70 bg-accent px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-slate-950 transition hover:bg-accent/90"
+              className="inline-flex rounded-full border border-accent/55 bg-white/[0.04] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-accent transition hover:bg-accent hover:text-slate-950"
             >
               Verify
             </a>
@@ -131,7 +131,7 @@ function BadgeCard({ item }) {
               href={item.verifyUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex rounded-full border border-accent/70 bg-accent px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-slate-950 transition hover:bg-accent/90"
+              className="inline-flex rounded-full border border-accent/55 bg-white/[0.04] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-accent transition hover:bg-accent hover:text-slate-950"
             >
               Verify
             </a>

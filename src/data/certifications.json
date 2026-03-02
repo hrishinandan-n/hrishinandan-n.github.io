@@ -1,11 +1,11 @@
 [
   {
-    "id": "cert-1",
+    "id": "cert-3",
     "image": "/assets/certifications/certificate-2.webp",
     "title": "AI Appreciate",
     "time": "2025",
     "category": "certificate",
-    "verifyUrl": ""
+    "verifyUrl": "https://ai-for-all.in/#/badge?id=U2FsdGVkX1s1L2a3S4hArcrfqDJ9ryFLV53okKFuaELrYzSMYAEGHMPp1L2u3SIbdpk54gj3ht9vbC"
   },
   {
     "id": "cert-2",
@@ -13,39 +13,23 @@
     "title": "AI Aware",
     "time": "2025",
     "category": "certificate",
-    "verifyUrl": ""
+    "verifyUrl": "https://ai-for-all.in/#/badge?id=U2FsdGVkX18DV671g3ZBTjvbt2R3BvM0uENp1L2u3Sv32qLcCGz98MTljcPaLhT3Nj9bp1L2u3S0"
   },
   {
-    "id": "cert-3",
+    "id": "cert-1",
     "image": "/assets/certifications/certificate-1.webp",
     "title": "Career Essentials in Generative AI",
     "time": "2023",
     "category": "certificate",
-    "verifyUrl": ""
+    "verifyUrl": "https://www.linkedin.com/learning/certificates/d669881d1699cf0a234ddb188ec401aff06d33b5c0d89e9be220554fe289b209?trk=share_certificate"
   },
   {
-    "id": "cert-4",
-    "image": "/assets/certifications/certificate-4.webp",
-    "title": "Saksharatha AI",
-    "time": "2025",
-    "category": "certificate",
-    "verifyUrl": ""
-  },
-  {
-    "id": "cert-5",
-    "image": "/assets/certifications/certificate-5.webp",
-    "title": "Shell Programming",
-    "time": "2021",
-    "category": "certificate",
-    "verifyUrl": ""
-  },
-  {
-    "id": "badge-1",
+    "id": "badge-3",
     "image": "/assets/certifications/badge-1.webp",
     "title": "AI Appreciate",
     "time": "2025",
     "category": "badge",
-    "verifyUrl": ""
+    "verifyUrl": "https://ai-for-all.in/#/badge?id=U2FsdGVkX1s1L2a3S4hArcrfqDJ9ryFLV53okKFuaELrYzSMYAEGHMPp1L2u3SIbdpk54gj3ht9vbC"
   },
   {
     "id": "badge-2",
@@ -53,14 +37,14 @@
     "title": "AI Aware",
     "time": "2025",
     "category": "badge",
-    "verifyUrl": ""
+    "verifyUrl": "https://ai-for-all.in/#/badge?id=U2FsdGVkX18DV671g3ZBTjvbt2R3BvM0uENp1L2u3Sv32qLcCGz98MTljcPaLhT3Nj9bp1L2u3S0"
   },
   {
-    "id": "badge-3",
+    "id": "badge-1",
     "image": "/assets/certifications/badge-3.webp",
     "title": "ML Foundations",
     "time": "2024",
     "category": "badge",
-    "verifyUrl": ""
+    "verifyUrl": "https://www.credly.com/earner/earned/badge/16580593-72f6-4c0a-9925-856b97d9c561"
   }
 ]
