@@ -1,77 +1,45 @@
 {
   "id": "skills-1",
-  "headline": "",
+  "headline": "Core skills I use consistently in project work. Additional tools are available under View All.",
+  "previewCountPerCategory": 3,
   "categories": [
     {
       "id": "skills-ml",
       "title": "Machine Learning",
       "items": [
-        {
-          "id": "skill-ml-3",
-          "name": "TensorFlow"
-        },
-        {
-          "id": "skill-ml-2",
-          "name": "Scikit-learn"
-        },
-        {
-          "id": "skill-ml-1",
-          "name": "Python"
-        }
+        { "id": "skill-ml-3", "name": "TensorFlow", "order": 3, "featured": true },
+        { "id": "skill-ml-2", "name": "Scikit-learn", "order": 2, "featured": true },
+        { "id": "skill-ml-1", "name": "Python", "order": 1, "featured": true }
       ]
     },
     {
       "id": "skills-backend-api",
       "title": "Backend & APIs",
       "items": [
-        {
-          "id": "skill-be-1",
-          "name": "Flask"
-        },
-        {
-          "id": "skill-be-2",
-          "name": "Django"
-        },
-        {
-          "id": "skill-be-3",
-          "name": "Django Rest Framework"
-        }
+        { "id": "skill-be-4", "name": "Flask", "order": 4, "featured": true },
+        { "id": "skill-be-3", "name": "Django REST Framework", "order": 3, "featured": true },
+        { "id": "skill-be-2", "name": "Django", "order": 2, "featured": true },
+        { "id": "skill-be-1", "name": "SQL", "order": 1, "featured": false }
       ]
     },
     {
       "id": "skills-frontend",
       "title": "Frontend",
       "items": [
-        {
-          "id": "skill-fe-1",
-          "name": "React"
-        },
-        {
-          "id": "skill-fe-3",
-          "name": "CSS"
-        },
-        {
-          "id": "skill-fe-4",
-          "name": "HTML"
-        }
+        { "id": "skill-fe-3", "name": "React", "order": 3, "featured": true },
+        { "id": "skill-fe-2", "name": "CSS", "order": 2, "featured": true },
+        { "id": "skill-fe-1", "name": "HTML", "order": 1, "featured": true }
       ]
     },
     {
       "id": "skills-tools",
       "title": "Tools & Platforms",
       "items": [
-        {
-          "id": "skill-tool-1",
-          "name": "Git/GitHub"
-        },
-        {
-          "id": "skill-tool-2",
-          "name": "Jupyter Notebook"
-        },
-        {
-          "id": "skill-tool-3",
-          "name": "Google Colab"
-        }
+        { "id": "skill-tool-5", "name": "Git/GitHub", "order": 5, "featured": true },
+        { "id": "skill-tool-4", "name": "Linux Shell", "order": 4, "featured": true },
+        { "id": "skill-tool-3", "name": "Jupyter Notebook", "order": 3, "featured": true },
+        { "id": "skill-tool-2", "name": "Google Colab", "order": 2, "featured": false },
+        { "id": "skill-tool-1", "name": "VS Code", "order": 1, "featured": false }
       ]
     }
   ]

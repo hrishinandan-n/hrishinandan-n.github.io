@@ -169,7 +169,9 @@
       "required": ["name"],
       "properties": {
         "id": { "type": ["string", "number"] },
-        "name": { "type": "string" }
+        "name": { "type": "string" },
+        "order": { "type": "number" },
+        "featured": { "type": "boolean" }
       }
     },
     "skillCategory": {
@@ -190,6 +192,7 @@
       "properties": {
         "id": { "type": ["string", "number"] },
         "headline": { "type": "string" },
+        "previewCountPerCategory": { "type": "number" },
         "categories": {
           "type": "array",
           "items": { "$ref": "#/$defs/skillCategory" }
