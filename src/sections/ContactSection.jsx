@@ -51,7 +51,7 @@ function ContactSection({ contactForm }) {
     try {
       const payload = {
         ...formState,
-        sheetId: formMeta.sheetId,
+        ...(formMeta.sheetId ? { sheetId: formMeta.sheetId } : {}),
         source: "portfolio-contact-form",
         submittedAt: new Date().toISOString()
       };

@@ -71,7 +71,7 @@
     },
     "contactForm": {
       "type": "object",
-      "required": ["id", "appScriptUrl", "sheetId", "successMessage", "errorMessage"],
+      "required": ["id", "appScriptUrl", "successMessage", "errorMessage"],
       "properties": {
         "id": { "type": ["string", "number"] },
         "appScriptUrl": { "type": "string" },
