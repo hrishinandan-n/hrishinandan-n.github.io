@@ -213,20 +213,20 @@ function BlogsSection({ blogs }) {
 
       {previewBlog ? (
         <div
-          className="fixed inset-0 z-[80] flex items-center justify-center bg-slate-950/90 p-4"
+          className="fixed inset-0 z-[80] flex items-start justify-center overflow-y-auto bg-slate-950/90 p-3 pt-16 sm:items-center sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label={`${previewBlog.title} image preview`}
           onClick={() => setPreviewBlog(null)}
         >
           <div
-            className="glass-surface relative w-full max-w-4xl overflow-hidden"
+            className="glass-surface relative w-full max-w-4xl overflow-hidden max-h-[88dvh] overflow-y-auto"
             onClick={(event) => event.stopPropagation()}
           >
             <OptimizedImage
               src={previewBlog.image}
               alt={previewBlog.title}
-              className="max-h-[72vh] w-full object-contain bg-slate-950/50"
+              className="max-h-[52dvh] w-full object-contain bg-slate-950/50 sm:max-h-[72vh]"
               width={1200}
               height={800}
               sizes="90vw"
