@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import OptimizedImage from "../common/OptimizedImage";
 
 const formatIssueTime = (value = "") => {
@@ -8,6 +9,9 @@ const formatIssueTime = (value = "") => {
 
 function ImagePreviewModal({ item, onClose }) {
   useEffect(() => {
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
     const onKeyDown = (event) => {
       if (event.key === "Escape") {
         onClose();
@@ -15,32 +19,41 @@ function ImagePreviewModal({ item, onClose }) {
     };
 
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = previousOverflow;
+    };
   }, [onClose]);
 
-  return (
+  if (typeof document === "undefined") {
+    return null;
+  }
+
+  return createPortal(
     <div
-      className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/90 p-4"
+      className="fixed inset-0 z-[120] flex items-center justify-center bg-slate-950/90 p-2 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label={`${item.title} image preview`}
       onClick={onClose}
     >
       <div
-        className="glass-surface relative w-full max-w-4xl overflow-hidden"
+        className="relative flex max-h-[96vh] max-w-[96vw] items-center justify-center"
         onClick={(event) => event.stopPropagation()}
       >
         <OptimizedImage
           src={item.image}
           alt={item.title}
-          className="max-h-[78vh] w-full object-contain bg-slate-950/45"
+          className="h-auto max-h-[94vh] w-auto max-w-[96vw] rounded-xl border border-slate-600 object-contain"
           width={1400}
           height={900}
           loading="eager"
           fetchPriority="high"
         />
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
 
@@ -51,7 +64,9 @@ function CertificateCard({ item }) {
 
   return (
     <>
-      <article className={`section-fade glass-card glass-hover flex h-full flex-col p-4 sm:p-5 ${hasVerifyLink ? "" : "opacity-90"}`}>
+      <article
+        className={`section-fade glass-card glass-hover flex h-full flex-col p-4 sm:p-5 ${hasVerifyLink ? "" : "opacity-90"}`}
+      >
         <button
           type="button"
           onClick={() => setIsPreviewOpen(true)}
