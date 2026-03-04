@@ -2,7 +2,7 @@ import OptimizedImage from "../components/common/OptimizedImage";
 
 function HeroSection({ hero, site }) {
   return (
-    <section id="hero" className="section-shell section-fade scroll-mt-24 pb-8 pt-24 sm:pb-10 sm:pt-28">
+    <section id="hero" className="section-shell section-fade scroll-mt-24 pb-8 pt-14 sm:pb-10 sm:pt-24 lg:pt-28">
       <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-12">
         <div className="space-y-6">
           <p className="inline-flex rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-accent backdrop-blur-md">
