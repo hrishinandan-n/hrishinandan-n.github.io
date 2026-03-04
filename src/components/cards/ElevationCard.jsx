@@ -88,17 +88,17 @@ function ElevationCard({ item, enableImagePopup = false, showCgpa = false }) {
 
       {enableImagePopup && isPreviewOpen ? (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-slate-950/90 p-4"
+          className="fixed inset-0 z-[70] flex items-start justify-center overflow-y-auto bg-slate-950/90 p-3 pt-16 sm:items-center sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label={`${item.title} preview`}
           onClick={() => setIsPreviewOpen(false)}
         >
-          <div className="relative max-h-[90vh] w-full max-w-4xl" onClick={(event) => event.stopPropagation()}>
+          <div className="relative w-full max-w-4xl" onClick={(event) => event.stopPropagation()}>
             <OptimizedImage
               src={item.image}
               alt={item.title}
-              className="max-h-[90vh] w-full rounded-2xl border border-slate-600 object-contain"
+              className="max-h-[76dvh] w-full rounded-2xl border border-slate-600 object-contain sm:max-h-[90vh]"
               width={1400}
               height={900}
               loading="eager"
