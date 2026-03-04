@@ -1,6 +1,6 @@
 [
   {
-    "id": "cert-3",
+    "id": "cert-4",
     "image": "/assets/certifications/certificate-2.webp",
     "title": "AI Appreciate",
     "time": "2025",
@@ -8,7 +8,7 @@
     "verifyUrl": "https://ai-for-all.in/#/badge?id=U2FsdGVkX1s1L2a3S4hArcrfqDJ9ryFLV53okKFuaELrYzSMYAEGHMPp1L2u3SIbdpk54gj3ht9vbC"
   },
   {
-    "id": "cert-2",
+    "id": "cert-3",
     "image": "/assets/certifications/certificate-3.webp",
     "title": "AI Aware",
     "time": "2025",
@@ -16,12 +16,20 @@
     "verifyUrl": "https://ai-for-all.in/#/badge?id=U2FsdGVkX18DV671g3ZBTjvbt2R3BvM0uENp1L2u3Sv32qLcCGz98MTljcPaLhT3Nj9bp1L2u3S0"
   },
   {
-    "id": "cert-1",
+    "id": "cert-2",
     "image": "/assets/certifications/certificate-1.webp",
     "title": "Career Essentials in Generative AI",
     "time": "2023",
     "category": "certificate",
     "verifyUrl": "https://www.linkedin.com/learning/certificates/d669881d1699cf0a234ddb188ec401aff06d33b5c0d89e9be220554fe289b209?trk=share_certificate"
+  },
+  {
+    "id": "cert-1",
+    "image": "/assets/certifications/certificate-6.webp",
+    "title": "NCIPET Conference",
+    "time": "APRIL 2024",
+    "category": "certificate",
+    "verifyUrl": ""
   },
   {
     "id": "badge-3",
