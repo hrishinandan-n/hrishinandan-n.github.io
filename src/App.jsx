@@ -29,10 +29,8 @@ function App() {
         <AchievementsSection achievements={data.achievements} />
         <AboutSection aboutMeta={data.aboutMeta} contactSocials={data.contactSocials} />
         <SkillsSection skills={data.skills} />
-        <div className="section-shell grid gap-10 lg:grid-cols-2 lg:items-start">
-          <EducationSection education={data.education} compact />
-          <ExperienceSection experience={data.experience} compact />
-        </div>
+        <ExperienceSection experience={data.experience} />
+        <EducationSection education={data.education} />
         {/* <ServicesSection services={data.services} /> */}
         <ProjectsSection projects={data.projects} />
         <BlogsSection blogs={data.blogs} />

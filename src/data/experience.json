@@ -1,9 +1,18 @@
 [
   {
+    "id": "experience-2",
+    "image": "/assets/experience/nitk.webp",
+    "title": "Project Associate",
+    "company": "NIT, Karnataka",
+    "time": "March 2026 - Present",
+    "description": ""
+  },
+  {
     "id": "experience-1",
     "image": "/assets/experience/brototype.webp",
-    "title": "Internship, Brototype",
-    "time": "May 2025 - Present",
+    "title": "Internship",
+    "company": "Brototype",
+    "time": "May 2025 - March 2026",
     "description": "Best Performer - Best Coordinator(x2)"
   }
 ]

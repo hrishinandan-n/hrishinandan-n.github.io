@@ -115,7 +115,8 @@
         "title": { "type": "string" },
         "time": { "type": "string" },
         "description": { "type": "string" },
-        "cgpa": { "type": "string" }
+        "cgpa": { "type": "string" },
+        "company": { "type": "string" }
       }
     },
     "richItem": {

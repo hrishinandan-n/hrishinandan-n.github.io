@@ -14,7 +14,7 @@ function ExperienceSection({ experience, compact = false }) {
       <SectionHeading eyebrow="Experience" />
       <div className={timelineClassName}>
         {experience.map((item, index) => (
-          <TimelineCard key={item.id} item={item} index={index} compact={compact} />
+          <TimelineCard key={item.id} item={item} index={index} compact={compact} showCompany />
         ))}
       </div>
     </section>

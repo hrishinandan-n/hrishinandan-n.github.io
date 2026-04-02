@@ -1,6 +1,6 @@
 import OptimizedImage from "../common/OptimizedImage";
 
-function TimelineCard({ item, index, compact = false }) {
+function TimelineCard({ item, index, compact = false, showCompany = false }) {
   const isEven = index % 2 === 0;
   const articleClassName = compact
     ? "section-fade relative pl-8"
@@ -10,6 +10,7 @@ function TimelineCard({ item, index, compact = false }) {
     : `absolute top-8 hidden h-4 w-4 rounded-full border-4 border-base bg-accent shadow-[0_0_14px_rgba(184,255,78,0.7)] md:block ${
         isEven ? "right-0 translate-x-1/2" : "left-0 -translate-x-1/2"
       }`;
+  const companyValue = typeof item.company === "string" ? item.company.trim() : "";
 
   return (
     <article className={articleClassName}>
@@ -23,7 +24,16 @@ function TimelineCard({ item, index, compact = false }) {
           height={420}
           sizes="(min-width: 1024px) 42vw, 100vw"
         />
-        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-accent">{item.time}</p>
+
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">{item.time}</p>
+          {showCompany && companyValue ? (
+            <p className="inline-flex rounded-full border border-white/30 bg-white/[0.07] px-3.5 py-1.5 text-xs font-bold tracking-[0.08em] text-[#eaf2ff]">
+              {companyValue}
+            </p>
+          ) : null}
+        </div>
+
         <h3 className="mt-2 font-display text-xl font-semibold text-ink">{item.title}</h3>
         <p className="mt-3 text-sm leading-relaxed text-slate-300">{item.description}</p>
       </div>
