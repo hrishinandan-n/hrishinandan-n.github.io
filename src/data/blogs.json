@@ -1,5 +1,15 @@
 [
   {
+    "id": "blog-12",
+    "image": "/assets/blogs/blog-12.webp",
+    "title": "Ensemble Methods in Machine Learning: Part 1",
+    "time": "01 September 2026",
+    "description": "Machine Learning Algorithms Classification",
+    "category": "Machine Learning",
+    "website": "http://medium.com/@hrishinandan/ensemble-methods-in-machine-learning-part-1-fad64517df29",
+    "highlighted": false
+  },
+  {
     "id": "blog-11",
     "image": "/assets/blogs/blog-11.webp",
     "title": "Classification Algorithms in Machine Learning: Logistic Regression, KNN, Decision Trees & SVM Explained",

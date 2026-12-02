@@ -1,5 +1,13 @@
 [
   {
+    "id": "education-2",
+    "image": "/assets/education/nitk.webp",
+    "title": "M.Tech. (Research) Computer Science and Engineering",
+    "time": "2026 - 2028",
+    "description": "National Institute of Technology Karnataka, Surathkal",
+    "cgpa": "X.XX"
+  },
+  {
     "id": "education-1",
     "image": "/assets/education/VJEC.webp",
     "title": "B.Tech. Computer Science and Engineering",
